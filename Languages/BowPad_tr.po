@@ -1,0 +1,2948 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 1900-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 15:34+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+# msgid/msgstr fields for Accelerator keys
+# Format is: "ID:xxxxxx:VACS+X" where:
+#    ID:xxxxx = the menu ID corresponding to the accelerator
+#    V = Virtual key (or blank if not used) - nearly always set!
+#    A = Alt key     (or blank if not used)
+#    C = Ctrl key    (or blank if not used)
+#    S = Shift key   (or blank if not used)
+#    X = upper case character
+# e.g. "V CS+Q" == Ctrl + Shift + 'Q'
+# ONLY Accelerator Keys with corresponding alphanumeric characters can be
+# updated i.e. function keys (F2), special keys (Delete, HoMe) etc. will not.
+# ONLY change the msgstr field. Do NOT change any other.
+# If you do not want to change an Accelerator Key, copy msgid to msgstr
+#. Resource IDs: (254)
+#, c-format
+msgid "%%i%%c%06Xno selection"
+msgstr ""
+
+#. Resource IDs: (224)
+#, c-format
+msgid "%d occurrences were replaced."
+msgstr ""
+
+#. Resource IDs: (170)
+#, c-format
+msgid "%s (copy).%s"
+msgstr "%s (kopya).%s"
+
+#. Resource IDs: (110)
+msgid "&Cancel"
+msgstr "&İptal"
+
+#. Resource IDs: (1)
+msgid "&Capture"
+msgstr "&Yakala"
+
+#. Resource IDs: (1)
+msgid "&Close"
+msgstr "&Kapat"
+
+#. Resource IDs: (60066)
+msgid "&Close Tab"
+msgstr "Sekmeyi &Kapat"
+
+#. Resource IDs: (185)
+msgid "&Edit"
+msgstr "&Düzenle"
+
+#. Resource IDs: (1001)
+msgid "&Find"
+msgstr "&Bul"
+
+#. Resource IDs: (60032)
+msgid "&New"
+msgstr "&Yeni"
+
+#. Resource IDs: (60042)
+msgid "&Open"
+msgstr "&Aç"
+
+#. Resource IDs: (60354)
+msgid "&Reload"
+msgstr "Yeniden &Yükle"
+
+#. Resource IDs: (1106)
+msgid "&Remove duplicate lines"
+msgstr "Yinelenen satırları &kaldır"
+
+#. Resource IDs: (1003)
+msgid "&Replace"
+msgstr "&Değiştir"
+
+#. Resource IDs: (107, 1126, 60047)
+msgid "&Save"
+msgstr "&Kaydet"
+
+#. Resource IDs: (1081)
+msgid "&Search for:"
+msgstr "&Aranan:"
+
+#. Resource IDs: (1083)
+msgid "&Sort Order:"
+msgstr "&Sıralama Düzeni:"
+
+#. Resource IDs: (1007)
+msgid "&Whole word"
+msgstr "&Tam sözcük"
+
+#. Resource IDs: (1074)
+msgid "."
+msgstr ""
+
+#. Resource IDs: (1069)
+msgid "..."
+msgstr ""
+
+#. Resource IDs: (1080)
+msgid "<"
+msgstr ""
+
+#. Resource IDs: (133)
+msgid "<a href=\"http://tools.stefankueng.com/BowPad_history.html\">Full details about this update</a>"
+msgstr ""
+
+#. Resource IDs: (1135)
+msgid "<a>(?)</a>"
+msgstr ""
+
+#. Resource IDs: (60053)
+msgid "A"
+msgstr ""
+
+#. Resource IDs: (60539)
+msgid "AB"
+msgstr ""
+
+#. Resource IDs: (1070)
+msgid "ANSI / Local encoding"
+msgstr "ANSI / Yerel kodlama"
+
+#. Resource IDs: (60062)
+msgid "AS"
+msgstr "AS"
+
+#. Resource IDs: (103)
+msgid "About BowPad"
+msgstr "BowPad Hakkında"
+
+#. Resource IDs: (145)
+msgid "Access denied!"
+msgstr "Erişim reddedildi!"
+
+#. Resource IDs: (146)
+#, c-format
+msgid "Access to the file '%s' was denied. Do you want to try again with elevated privileges?"
+msgstr "'%s' dosyasına erişim reddedildi. Yükseltilmiş ayrıcalıklarla yeniden denemek istiyor musunuz?"
+
+#. Resource IDs: (1113)
+msgid "Add newline to capture"
+msgstr "Yakalamaya yeni satır ekle"
+
+#. Resource IDs: (265)
+msgid "Add to quick access toolbar"
+msgstr "Hızlı erişim araç çubuğuna ekle"
+
+#. Resource IDs: (217)
+msgid "Add word to dictionary"
+msgstr "Sözlüğe kelime ekle"
+
+#. Resource IDs: (255, 60654)
+msgid "Advanced Settings"
+msgstr "Gelişmiş Ayarlar"
+
+#. Resource IDs: (60563)
+msgid "All plugin commands are listed here"
+msgstr "Tüm eklenti komutları burada listelenir"
+
+#. Resource IDs: (60141)
+msgid "Allows to load a file with a specific encoding"
+msgstr "Bir dosyanın belirli bir kodlamayla yüklenmesini sağlar"
+
+#. Resource IDs: (131)
+msgid "An update for BowPad is available"
+msgstr "BowPad için bir güncelleme mevcut"
+
+#. Resource IDs: (1126)
+msgid "Apply/Add"
+msgstr "Uygula/Ekle"
+
+#. Resource IDs: (172)
+#, c-format
+msgid "Are you sure you want to delete the file '%s'?"
+msgstr "'%s' dosyasını silmek istediğinizden emin misiniz?"
+
+#. Resource IDs: (165)
+#, c-format
+msgid "Are you sure you want to reload '%s'?"
+msgstr "'%s' dosyasını yeniden yüklemek istediğinizden emin misiniz?"
+
+#. Resource IDs: (204)
+msgid "Ascending (A-Z)"
+msgstr "Artan (A-Z)"
+
+#. Resource IDs: (60064)
+msgid "Asks where to save the current tab"
+msgstr "Geçerli sekmenin nereye kaydedileceğini sorar"
+
+#. Resource IDs: (65535)
+msgid "Author: Stefan Küng"
+msgstr "Geliştirici: Stefan Küng"
+
+#. Resource IDs: (60538, 60540)
+msgid "Auto Braces"
+msgstr "Otomatik Ayraçlar"
+
+#. Resource IDs: (60057, 60058)
+msgid "Auto save"
+msgstr "Otomatik kaydet"
+
+#. Resource IDs: (60498)
+msgid "Auto-save on close"
+msgstr "Kapatırken otomatik kaydet"
+
+#. Resource IDs: (60500)
+msgid "Auto-saves modified files"
+msgstr "Değiştirilen dosyaları otomatik olarak kaydeder"
+
+#. Resource IDs: (60501)
+msgid "Auto-saves modified files when the session closes and restores the modified state on load"
+msgstr "Oturum kapandığında değiştirilen dosyaları otomatik kaydeder ve yüklendiğinde değiştirilmiş durumu geri yükler"
+
+#. Resource IDs: (60645)
+msgid "Autocomplete"
+msgstr "Otomatik tamamlama"
+
+#. Resource IDs: (135)
+msgid "Available Languages"
+msgstr "Kullanılabilir Diller"
+
+#. Resource IDs: (1075)
+msgid "Available plugins"
+msgstr "Kullanılabilir eklentiler"
+
+#. Resource IDs: (60371)
+msgid "BC"
+msgstr "BC"
+
+#. Resource IDs: (60376)
+msgid "BN"
+msgstr "BN"
+
+#. Resource IDs: (109)
+msgid "BOWPAD"
+msgstr "BOWPAD"
+
+#. Resource IDs: (60381)
+msgid "BP"
+msgstr "BP"
+
+#. Resource IDs: (60366)
+msgid "BT"
+msgstr "BT"
+
+#. Resource IDs: (1020)
+msgid "Bold"
+msgstr "Kalın"
+
+#. Resource IDs: (60365)
+msgid "Bookmark"
+msgstr "Yer İmi"
+
+#. Resource IDs: (60361, 60363)
+msgid "Bookmarks"
+msgstr "Yer İmleri"
+
+#. Resource IDs: (103)
+msgid "BowPad"
+msgstr ""
+
+#. Resource IDs: (130)
+msgid "BowPad Text Editor"
+msgstr ""
+
+#. Resource IDs: (260)
+msgid "BowPad lexer file"
+msgstr "BowPad sözdizimi çözümleyici dosyası"
+
+#. Resource IDs: (283)
+msgid "Bowpad entry added to the Windows 11 explorer context menu"
+msgstr "BowPad girdisi Windows 11 Gezgin bağlam menüsüne eklendi"
+
+#. Resource IDs: (284)
+msgid "Bowpad entry removed from the Windows 11 explorer context menu"
+msgstr "BowPad girdisi Windows 11 Gezgin bağlam menüsünden kaldırıldı"
+
+#. Resource IDs: (60011, 60067, 60082)
+msgid "C"
+msgstr "C"
+
+#. Resource IDs: (60072, 60646)
+msgid "CA"
+msgstr "CA"
+
+#. Resource IDs: (60223)
+msgid "CC"
+msgstr "CC"
+
+#. Resource IDs: (60023)
+msgid "CO"
+msgstr "CO"
+
+#. Resource IDs: (60159)
+msgid "CR"
+msgstr "CR"
+
+#. Resource IDs: (60145)
+msgid "CT"
+msgstr "CT"
+
+#. Resource IDs: (60229)
+msgid "CU"
+msgstr "CU"
+
+#. Resource IDs: (2)
+msgid "Cancel"
+msgstr "İptal"
+
+#. Resource IDs: (174)
+msgid ""
+"Cancel\n"
+"Do not delete the file."
+msgstr ""
+"İptal\n"
+"Dosyayı silme."
+
+#. Resource IDs: (223)
+msgid ""
+"Cancel\n"
+"Leave the file where it is."
+msgstr ""
+"İptal\n"
+"Dosyayı olduğu yerde bırak."
+
+#. Resource IDs: (164)
+msgid ""
+"Cancel\n"
+"The file is not created."
+msgstr ""
+"İptal\n"
+"Dosya oluşturulmaz."
+
+#. Resource IDs: (122)
+msgid ""
+"Cancel\n"
+"The file is not loaded again."
+msgstr ""
+"İptal\n"
+"Dosya yeniden yüklenmez."
+
+#. Resource IDs: (167)
+msgid ""
+"Cancel\n"
+"The unsaved modifications will be kept."
+msgstr ""
+"İptal\n"
+"Kaydedilmemiş değişiklikler korunacaktır."
+
+#. Resource IDs: (247, 60201)
+msgid "Capture Regex"
+msgstr "Düzenli İfade (Regex) Yakala"
+
+#. Resource IDs: (60203)
+msgid "Capture regular expressions"
+msgstr "Düzenli ifadeleri yakala"
+
+#. Resource IDs: (1104)
+msgid "Case insensitive"
+msgstr "Büyük/küçük harfe duyarsız"
+
+#. Resource IDs: (60234)
+msgid "Change Case"
+msgstr "Büyük/Küçük Harf Değiştir"
+
+#. Resource IDs: (1062)
+msgid "Check a plugin to install it, uncheck it to deinstall it."
+msgstr "Bir eklentiyi yüklemek için işaretleyin, kaldırmak için işaretini kaldırın."
+
+#. Resource IDs: (1027)
+msgid "Check for Updates"
+msgstr "Güncellemeleri Denetle"
+
+#. Resource IDs: (60633)
+msgid "Check for errors only in comments, strings and text"
+msgstr "Hataları yalnızca yorumlarda, dizelerde ve metinlerde denetle"
+
+#. Resource IDs: (268)
+msgid "Check for updates"
+msgstr "Güncellemeleri denetle"
+
+#. Resource IDs: (60627)
+msgid "Check spelling"
+msgstr "Yazım denetimi yap"
+
+#. Resource IDs: (65535)
+msgid "Chose the encoding of new files"
+msgstr "Yeni dosyaların kodlamasını seçin"
+
+#. Resource IDs: (65535)
+msgid "Chose the line ending of new files"
+msgstr "Yeni dosyaların satır sonunu seçin"
+
+#. Resource IDs: (60370, 60372)
+msgid "Clear Bookmarks"
+msgstr "Yer İmlerini Temizle"
+
+#. Resource IDs: (60670)
+msgid "Clear all styles"
+msgstr "Tüm stilleri temizle"
+
+#. Resource IDs: (60010, 60083, 60088, 60093, 60098)
+msgid "Clipboard"
+msgstr "Pano"
+
+#. Resource IDs: (2)
+msgid "Close"
+msgstr "Kapat"
+
+#. Resource IDs: (60073)
+msgid "Close All Tabs"
+msgstr "Tüm Sekmeleri Kapat"
+
+#. Resource IDs: (60510)
+msgid "Close All Tabs Except This One"
+msgstr "Bu Sekme Dışındaki Tüm Sekmeleri Kapat"
+
+#. Resource IDs: (60068)
+msgid "Close Tab"
+msgstr "Sekmeyi Kapat"
+
+#. Resource IDs: (60071)
+msgid "Close all"
+msgstr "Tümünü kapat"
+
+#. Resource IDs: (60509)
+msgid "Close all but this"
+msgstr "Bu hariç tümünü kapat"
+
+#. Resource IDs: (60069)
+msgid "Close the current tab"
+msgstr "Geçerli sekmeyi kapatır"
+
+#. Resource IDs: (126)
+msgid ""
+"Close the document\n"
+"The document tab is closed."
+msgstr ""
+"Belgeyi kapat\n"
+"Belge sekmesi kapatılır."
+
+#. Resource IDs: (60074)
+msgid "Closes all open files"
+msgstr "Açık olan tüm dosyaları kapatır"
+
+#. Resource IDs: (60511)
+msgid "Closes all open files except the current one"
+msgstr "Geçerli dosya dışındaki tüm açık dosyaları kapatır"
+
+#. Resource IDs: (60409)
+msgid "Cmd"
+msgstr "Komut"
+
+#. Resource IDs: (60022)
+msgid "Code"
+msgstr "Kod"
+
+#. Resource IDs: (256)
+msgid "Code Snippets"
+msgstr "Kod Parçacıkları"
+
+#. Resource IDs: (113)
+msgid "Codepages/Character sets"
+msgstr "Kod sayfaları/Karakter kümeleri"
+
+#. Resource IDs: (65535)
+msgid "Color"
+msgstr "Renk"
+
+#. Resource IDs: (1061)
+msgid "Command Line:"
+msgstr "Komut Satırı:"
+
+#. Resource IDs: (1060)
+msgid "Command Name:"
+msgstr "Komut Adı:"
+
+#. Resource IDs: (60222, 60224)
+msgid "Comment"
+msgstr "Yorum Yap"
+
+#. Resource IDs: (60225)
+msgid "Comments the selected text"
+msgstr "Seçili metni yorum satırı yapar"
+
+#. Resource IDs: (60650, 60651)
+msgid "Configure Code Snippets"
+msgstr "Kod Parçacıklarını Yapılandır"
+
+#. Resource IDs: (60534)
+msgid "Configure Keyboard Shortcuts"
+msgstr "Klavye Kısayollarını Yapılandır"
+
+#. Resource IDs: (154, 60558)
+msgid "Configure Plugins"
+msgstr "Eklentileri Yapılandır"
+
+#. Resource IDs: (60533)
+msgid "Configure Shortcuts"
+msgstr "Kısayolları Yapılandır"
+
+#. Resource IDs: (60212, 60214)
+msgid "Configure Styles"
+msgstr "Stilleri Yapılandır"
+
+#. Resource IDs: (60215)
+msgid "Configure colors, fonts, styles and sizes"
+msgstr "Renkleri, yazı tiplerini, stilleri ve boyutları yapılandırır"
+
+#. Resource IDs: (60484, 60485)
+msgid "Configure custom commands"
+msgstr "Özel komutları yapılandır"
+
+#. Resource IDs: (60557)
+msgid "Configure plugins"
+msgstr "Eklentileri yapılandır"
+
+#. Resource IDs: (60144, 60146)
+msgid "Convert to"
+msgstr "Dönüştür"
+
+#. Resource IDs: (60352)
+msgid "Converts all spaces in the document to tabs"
+msgstr "Belgedeki tüm boşlukları sekmelere dönüştürür"
+
+#. Resource IDs: (60347)
+msgid "Converts all tabs in the document to spaces"
+msgstr "Belgedeki tüm sekmeleri boşluklara dönüştürür"
+
+#. Resource IDs: (60147)
+msgid "Converts the file to the specified encoding"
+msgstr "Dosyayı belirtilen kodlamaya dönüştürür"
+
+#. Resource IDs: (60249)
+msgid "Converts the selection to Title Case"
+msgstr "Seçimi Başlık Düzenine (İlk Harfler Büyük) dönüştürür"
+
+#. Resource IDs: (60239)
+msgid "Converts the selection to UPPERcase"
+msgstr "Seçimi BÜYÜK harfe dönüştürür"
+
+#. Resource IDs: (60244)
+msgid "Converts the selection to lowercase"
+msgstr "Seçimi küçük harfe dönüştürür"
+
+#. Resource IDs: (60519)
+msgid "Copies the name of the current file to the clipboard"
+msgstr "Geçerli dosyanın adını panoya kopyalar"
+
+#. Resource IDs: (60515)
+msgid "Copies the path of the current file to the clipboard"
+msgstr "Geçerli dosyanın yolunu panoya kopyalar"
+
+#. Resource IDs: (60523)
+msgid "Copies the path of the directory of the current file to the clipboard"
+msgstr "Geçerli dosyanın bulunduğu dizinin yolunu panoya kopyalar"
+
+#. Resource IDs: (60081)
+msgid "Copy"
+msgstr "Kopyala"
+
+#. Resource IDs: (60521, 60522)
+msgid "Copy Directory"
+msgstr "Dizini Kopyala"
+
+#. Resource IDs: (60517, 60518)
+msgid "Copy Name"
+msgstr "Adı Kopyala"
+
+#. Resource IDs: (60513, 60514)
+msgid "Copy Path"
+msgstr "Yolu Kopyala"
+
+#. Resource IDs: (60084)
+msgid "Copy the current selection to the clipboard. Hold down the shift key to copy the text formatted."
+msgstr "Geçerli seçimi panoya kopyalar. Metni biçimlendirilmiş olarak kopyalamak için Shift tuşunu basılı tutun."
+
+#. Resource IDs: (221)
+msgid ""
+"Copy the file\n"
+"The copy is opened in another tab."
+msgstr ""
+"Dosyayı kopyala\n"
+"Kopyası başka bir sekmede açılır."
+
+#. Resource IDs: (60629)
+msgid "Correct spelling mistakes"
+msgstr "Yazım hatalarını düzelt"
+
+#. Resource IDs: (213)
+msgid "Corrections"
+msgstr "Düzeltmeler"
+
+#. Resource IDs: (60676)
+msgid "Corresponding File"
+msgstr "Karşılık Gelen Dosya"
+
+#. Resource IDs: (194)
+msgid "Corresponding Files"
+msgstr "Karşılık Gelen Dosyalar"
+
+#. Resource IDs: (141)
+msgid "Could not download the language file!"
+msgstr "Dil dosyası indirilemedi!"
+
+#. Resource IDs: (201)
+#, c-format
+msgid "Create '%s'"
+msgstr "'%s' oluştur"
+
+#. Resource IDs: (202)
+msgid "Create Corresponding File"
+msgstr "Karşılık Gelen Dosyayı Oluştur"
+
+#. Resource IDs: (238)
+msgid "Create corresponding files"
+msgstr "Karşılık gelen dosyaları oluştur"
+
+#. Resource IDs: (1089)
+msgid "Create files on OK."
+msgstr "Tamam'a basıldığında dosyaları oluştur."
+
+#. Resource IDs: (163)
+msgid ""
+"Create\n"
+"An empty file is created."
+msgstr ""
+"Oluştur\n"
+"Boş bir dosya oluşturulur."
+
+#. Resource IDs: (60553)
+msgid "Creates a copy of the current tab"
+msgstr "Geçerli sekmenin bir kopyasını oluşturur"
+
+#. Resource IDs: (60035)
+msgid "Creates a new tab with an empty document"
+msgstr "Boş bir belgeyle yeni bir sekme oluşturur"
+
+#. Resource IDs: (114)
+msgid ""
+"Ctrl+click to follow URL\n"
+"or click here"
+msgstr ""
+"URL'yi izlemek için Ctrl+tıklayın\n"
+"veya buraya tıklayın"
+
+#. Resource IDs: (259)
+#, c-format
+msgid "Custom Command %d"
+msgstr "Özel Komut %d"
+
+#. Resource IDs: (1049, 60454)
+msgid "Custom Command 0"
+msgstr "Özel Komut 0"
+
+#. Resource IDs: (1050, 60457)
+msgid "Custom Command 1"
+msgstr "Özel Komut 1"
+
+#. Resource IDs: (1051, 60460)
+msgid "Custom Command 2"
+msgstr "Özel Komut 2"
+
+#. Resource IDs: (1052, 60463)
+msgid "Custom Command 3"
+msgstr "Özel Komut 3"
+
+#. Resource IDs: (1053, 60466)
+msgid "Custom Command 4"
+msgstr "Özel Komut 4"
+
+#. Resource IDs: (1054, 60469)
+msgid "Custom Command 5"
+msgstr "Özel Komut 5"
+
+#. Resource IDs: (1055, 60472)
+msgid "Custom Command 6"
+msgstr "Özel Komut 6"
+
+#. Resource IDs: (1056, 60475)
+msgid "Custom Command 7"
+msgstr "Özel Komut 7"
+
+#. Resource IDs: (1057, 60478)
+msgid "Custom Command 8"
+msgstr "Özel Komut 8"
+
+#. Resource IDs: (1058, 60481)
+msgid "Custom Command 9"
+msgstr "Özel Komut 9"
+
+#. Resource IDs: (149)
+msgid "Custom Commands"
+msgstr "Özel Komutlar"
+
+#. Resource IDs: (60086)
+msgid "Cut"
+msgstr "Kes"
+
+#. Resource IDs: (60089)
+msgid "Cut the current selection to the clipboard. Hold down the shift key to cut the text formatted."
+msgstr "Geçerli seçimi panoya keser. Metni biçimlendirilmiş olarak kesmek için Shift tuşunu basılı tutun."
+
+#. Resource IDs: (60264)
+msgid "DD"
+msgstr "DD"
+
+#. Resource IDs: (60207)
+msgid "DEL"
+msgstr "DEL"
+
+#. Resource IDs: (60396)
+msgid "Dark"
+msgstr "Koyu"
+
+#. Resource IDs: (60398)
+msgid "Dark Theme"
+msgstr "Koyu Tema"
+
+#. Resource IDs: (153)
+msgid "Defaults for new files"
+msgstr "Yeni dosyalar için varsayılanlar"
+
+#. Resource IDs: (1129, 60206)
+msgid "Delete"
+msgstr "Sil"
+
+#. Resource IDs: (60547, 60548)
+msgid "Delete File"
+msgstr "Dosyayı Sil"
+
+#. Resource IDs: (171)
+msgid "Delete file"
+msgstr "Dosyayı sil"
+
+#. Resource IDs: (173)
+msgid ""
+"Delete\n"
+"The file will be removed."
+msgstr ""
+"Sil\n"
+"Dosya kaldırılacaktır."
+
+#. Resource IDs: (60549)
+msgid "Deletes the file of the current tab"
+msgstr "Geçerli sekmedeki dosyayı siler"
+
+#. Resource IDs: (205)
+msgid "Descending (Z-A)"
+msgstr "Azalan (Z-A)"
+
+#. Resource IDs: (60259)
+msgid "Determines whether a tab is inserted or spaces when the tab key is pressed."
+msgstr "Tab tuşuna basıldığında sekme mi yoksa boşluk mu ekleneceğini belirler."
+
+#. Resource IDs: (129)
+msgid ""
+"Do &not download the update\n"
+"You will be reminded again about the update in a week."
+msgstr ""
+"Güncellemeyi &indirme\n"
+"Güncelleme bir hafta içinde size tekrar hatırlatılacaktır."
+
+#. Resource IDs: (212)
+msgid "Do this for all files"
+msgstr "Bunu tüm dosyalar için yap"
+
+#. Resource IDs: (219)
+#, c-format
+msgid "Do you want to copy the file '%s' to '%s'?"
+msgstr "'%s' dosyasını '%s' konumuna kopyalamak istiyor musunuz?"
+
+#. Resource IDs: (220)
+#, c-format
+msgid "Do you want to move the file '%s' to '%s'?"
+msgstr "'%s' dosyasını '%s' konumuna taşımak istiyor musunuz?"
+
+#. Resource IDs: (106)
+#, c-format
+msgid "Do you want to save changes to \"%s\"?"
+msgstr "\"%s\" dosyasındaki değişiklikleri kaydetmek istiyor musunuz?"
+
+#. Resource IDs: (108)
+msgid "Do&n't save"
+msgstr "&Kaydetme"
+
+#. Resource IDs: (60570)
+msgid "Document Summary"
+msgstr "Belge Özeti"
+
+#. Resource IDs: (116)
+msgid "Document modified"
+msgstr "Belge değiştirildi"
+
+#. Resource IDs: (123)
+msgid "Document removed"
+msgstr "Belge kaldırıldı"
+
+#. Resource IDs: (150)
+msgid ""
+"Don't Save\n"
+"The file is not saved."
+msgstr ""
+"Kaydetme\n"
+"Dosya kaydedilmez."
+
+#. Resource IDs: (148)
+msgid ""
+"Don't open\n"
+"The file is not opened."
+msgstr ""
+"Açma\n"
+"Dosya açılmaz."
+
+#. Resource IDs: (127)
+msgid ""
+"Download and install the update\n"
+"Updates BowPad to the latest version."
+msgstr ""
+"Güncellemeyi indir ve yükle\n"
+"BowPad'i en son sürüme günceller."
+
+#. Resource IDs: (140)
+msgid "Download of language list succeeded. Now you can select a language from that list."
+msgstr "Dil listesi başarıyla indirildi. Artık bu listeden bir dil seçebilirsiniz."
+
+#. Resource IDs: (128)
+msgid ""
+"Download the update\n"
+"You have to install the update manually."
+msgstr ""
+"Güncellemeyi indir\n"
+"Güncellemeyi el ile yüklemeniz gerekir."
+
+#. Resource IDs: (275)
+msgid "Draws a frame around the current line"
+msgstr "Geçerli satırın etrafına bir çerçeve çizer"
+
+#. Resource IDs: (60263, 60265)
+msgid "Duplicate Line"
+msgstr "Satırı Çoğalt"
+
+#. Resource IDs: (60266)
+msgid "Duplicates the current line"
+msgstr "Geçerli satırı çoğaltır"
+
+#. Resource IDs: (60006)
+msgid "E"
+msgstr "E"
+
+#. Resource IDs: (60029)
+msgid "E&xit"
+msgstr "&Çıkış"
+
+#. Resource IDs: (60136)
+msgid "ENC"
+msgstr "ENC"
+
+#. Resource IDs: (60156)
+msgid "EOL"
+msgstr "EOL"
+
+#. Resource IDs: (60296)
+msgid "ES"
+msgstr "ES"
+
+#. Resource IDs: (60005)
+msgid "Edit"
+msgstr "Düzenle"
+
+#. Resource IDs: (60295)
+msgid "Edit Selection"
+msgstr "Seçimi Düzenle"
+
+#. Resource IDs: (60298)
+msgid "Edit all occurrences of the current selection at once"
+msgstr "Geçerli seçimin tüm eşleşmelerini aynı anda düzenler"
+
+#. Resource IDs: (60658)
+msgid "Edit at end"
+msgstr "Sonda düzenle"
+
+#. Resource IDs: (60660)
+msgid "Edit at end of selected lines"
+msgstr "Seçili satırların sonunda düzenler"
+
+#. Resource IDs: (187)
+msgid "Elevated"
+msgstr "Yükseltilmiş"
+
+#. Resource IDs: (60541)
+msgid "Enable to automatically add a closing brace when an opening brace is entered"
+msgstr "Açma ayracı girildiğinde kapatma ayracını otomatik eklemek için etkinleştirin"
+
+#. Resource IDs: (273)
+msgid "Enables hardware acceleration for drawing"
+msgstr "Çizim için donanım hızlandırmasını etkinleştirir"
+
+#. Resource IDs: (60621)
+msgid "Enables/Disables the spell checker"
+msgstr "Yazım denetimini etkinleştirir/devre dışı bırakır"
+
+#. Resource IDs: (60135)
+msgid "Encoding"
+msgstr "Kodlama"
+
+#. Resource IDs: (207)
+#, c-format
+msgid "Encoding: %s"
+msgstr "Kodlama: %s"
+
+#. Resource IDs: (264)
+msgid "Enter command name"
+msgstr "Komut adını girin"
+
+#. Resource IDs: (65535)
+msgid "Extension"
+msgstr "Uzantı"
+
+#. Resource IDs: (60008, 60026, 60182, 60202)
+msgid "F"
+msgstr "F"
+
+#. Resource IDs: (235)
+msgid "F&iles (e.g.: *.txt;*.dat):"
+msgstr "D&osyalar (örn.: *.txt;*.dat):"
+
+#. Resource IDs: (236)
+msgid "F&older to search:"
+msgstr "Aranacak &klasör:"
+
+#. Resource IDs: (60187, 60504)
+msgid "FN"
+msgstr "FN"
+
+#. Resource IDs: (60192)
+msgid "FP"
+msgstr "FP"
+
+#. Resource IDs: (60077)
+msgid "FR"
+msgstr "FR"
+
+#. Resource IDs: (60197)
+msgid "FSN"
+msgstr "FSN"
+
+#. Resource IDs: (60131)
+msgid "FT"
+msgstr "FT"
+
+#. Resource IDs: (139)
+msgid "Failed to download the list of available languages."
+msgstr "Kullanılabilir dillerin listesi indirilemedi."
+
+#. Resource IDs: (169)
+#, c-format
+msgid ""
+"Failed to load the file '%s'.\r\n"
+"\r\n"
+"The error message is:\r\n"
+"%s"
+msgstr ""
+"'%s' dosyası yüklenemedi.\r\n"
+"\r\n"
+"Hata iletisi:\r\n"
+"%s"
+
+#. Resource IDs: (186)
+#, c-format
+msgid ""
+"Failed to save the file '%s'.\r\n"
+"\r\n"
+"The error message is:\r\n"
+"%s"
+msgstr ""
+"'%s' dosyası kaydedilemedi.\r\n"
+"\r\n"
+"Hata iletisi:\r\n"
+"%s"
+
+#. Resource IDs: (137)
+msgid "Fetch remote languages..."
+msgstr "Uzak dilleri getir..."
+
+#. Resource IDs: (247)
+msgid "Fetching plugins list - please wait..."
+msgstr "Eklenti listesi getiriliyor - lütfen bekleyin..."
+
+#. Resource IDs: (152, 60007)
+msgid "File"
+msgstr "Dosya"
+
+#. Resource IDs: (60130)
+msgid "File Tree"
+msgstr "Dosya Ağacı"
+
+#. Resource IDs: (246)
+#, c-format
+msgid "File \"%s\" already exists."
+msgstr "\"%s\" dosyası zaten var."
+
+#. Resource IDs: (161)
+msgid "File does not exist"
+msgstr "Dosya mevcut değil"
+
+#. Resource IDs: (255)
+msgid ""
+"File extensions for this style, separated by semicolon.\n"
+"Example: cpp;c;h;hpp"
+msgstr ""
+"Bu stil için noktalı virgülle ayrılmış dosya uzantıları.\n"
+"Örnek: cpp;c;h;hpp"
+
+#. Resource IDs: (104)
+msgid "File is too big to be opened by BowPad"
+msgstr "Dosya BowPad tarafından açılamayacak kadar büyük"
+
+#. Resource IDs: (279)
+msgid ""
+"File tree is empty\r\n"
+"no files to show"
+msgstr ""
+"Dosya ağacı boş\r\n"
+"gösterilecek dosya yok"
+
+#. Resource IDs: (239)
+msgid "Filename required for first file."
+msgstr "İlk dosya için dosya adı gerekli."
+
+#. Resource IDs: (240)
+msgid "Filename required for second file."
+msgstr "İkinci dosya için dosya adı gerekli."
+
+#. Resource IDs: (241)
+msgid "Filenames must be different."
+msgstr "Dosya adları farklı olmalıdır."
+
+#. Resource IDs: (245)
+#, c-format
+msgid "Files \"%s\" and \"%s\" already exist."
+msgstr "\"%s\" ve \"%s\" dosyaları zaten var."
+
+#. Resource IDs: (60167)
+msgid "Find"
+msgstr "Bul"
+
+#. Resource IDs: (60183)
+msgid "Find && Replace"
+msgstr "Bul && Değiştir"
+
+#. Resource IDs: (158)
+msgid "Find &All"
+msgstr "&Tümünü Bul"
+
+#. Resource IDs: (210)
+msgid "Find All In &Folder"
+msgstr "&Klasörde Tümünü Bul"
+
+#. Resource IDs: (159)
+msgid "Find All In All &Tabs"
+msgstr "Tüm &Sekmelerde Tümünü Bul"
+
+#. Resource IDs: (1073)
+msgid "Find Fi&les"
+msgstr "&Dosyaları Bul"
+
+#. Resource IDs: (225)
+msgid "Find Files"
+msgstr "Dosyaları Bul"
+
+#. Resource IDs: (60186, 60188)
+msgid "Find Next"
+msgstr "Sonrakini Bul"
+
+#. Resource IDs: (60196, 60198)
+msgid "Find Next Selected"
+msgstr "Seçili Olan Sonrakini Bul"
+
+#. Resource IDs: (60191, 60193)
+msgid "Find Previous"
+msgstr "Öncekini Bul"
+
+#. Resource IDs: (1016)
+msgid "Find Result Action"
+msgstr "Bulma Sonucu Eylemi"
+
+#. Resource IDs: (233)
+msgid "Find and Replace for functions is not implemented."
+msgstr "İşlevler için Bul ve Değiştir henüz uygulanmadı."
+
+#. Resource IDs: (143)
+msgid "Find and replace"
+msgstr "Bul ve değiştir"
+
+#. Resource IDs: (231)
+msgid "Find previous."
+msgstr "Öncekini bul."
+
+#. Resource IDs: (60179, 60181)
+msgid "Find/Replace"
+msgstr "Bul/Değiştir"
+
+#. Resource IDs: (242)
+#, c-format
+msgid "Folder \"%s\" does not exist."
+msgstr "\"%s\" klasörü mevcut değil."
+
+#. Resource IDs: (243)
+msgid "Folder required for first file."
+msgstr "İlk dosya için klasör gerekli."
+
+#. Resource IDs: (244)
+msgid "Folder required for second file."
+msgstr "İkinci dosya için klasör gerekli."
+
+#. Resource IDs: (60573)
+msgid "Folding"
+msgstr "Katlama"
+
+#. Resource IDs: (60581, 60582)
+msgid "Folding Off"
+msgstr "Katlama Kapalı"
+
+#. Resource IDs: (60578, 60579)
+msgid "Folding On"
+msgstr "Katlama Açık"
+
+#. Resource IDs: (1015)
+msgid "Follow Tab"
+msgstr "Sekmeyi İzle"
+
+#. Resource IDs: (60537, 65535)
+msgid "Font"
+msgstr "Yazı Tipi"
+
+#. Resource IDs: (199)
+#, c-format
+msgid "Found: %d matches in %d tabs."
+msgstr "Bulunan: %d sekmede %d eşleşme."
+
+#. Resource IDs: (198)
+#, c-format
+msgid "Found: %d matches."
+msgstr "Bulunan: %d eşleşme."
+
+#. Resource IDs: (274)
+msgid "Frame for current line"
+msgstr "Geçerli satır için çerçeve"
+
+#. Resource IDs: (203)
+#, c-format
+msgid ""
+"Full file path:\r\n"
+"%s\r\n"
+"\r\n"
+"Word count: %ld\r\n"
+"Lines: %ld\r\n"
+"Empty lines: %ld\r\n"
+"Paragraphs: %ld\r\n"
+msgstr ""
+"Tam dosya yolu:\r\n"
+"%s\r\n"
+"\r\n"
+"Sözcük sayısı: %ld\r\n"
+"Satırlar: %ld\r\n"
+"Boş satırlar: %ld\r\n"
+"Paragraflar: %ld\r\n"
+
+#. Resource IDs: (1010, 60503, 60505)
+msgid "Functions"
+msgstr "İşlevler"
+
+#. Resource IDs: (60324)
+msgid "GL"
+msgstr "GL"
+
+#. Resource IDs: (60329)
+msgid "GS"
+msgstr "GS"
+
+#. Resource IDs: (60204)
+msgid "Get captures of a regular expression from the current tab"
+msgstr "Geçerli sekmeden düzenli ifade yakalamalarını alır"
+
+#. Resource IDs: (145, 60323, 60325)
+msgid "Go to line"
+msgstr "Satıra git"
+
+#. Resource IDs: (60328, 60330)
+msgid "Go to symbol"
+msgstr "Sembole git"
+
+#. Resource IDs: (60359)
+msgid "Goto"
+msgstr "Git"
+
+#. Resource IDs: (60025, 60097)
+msgid "H"
+msgstr "H"
+
+#. Resource IDs: (272)
+msgid "Hardware acceleration"
+msgstr "Donanım hızlandırma"
+
+#. Resource IDs: (1113)
+msgid "Highlight all matches"
+msgstr "Tüm eşleşmeleri vurgula"
+
+#. Resource IDs: (276)
+msgid "Highlight matching braces"
+msgstr "Eşleşen ayraçları vurgula"
+
+#. Resource IDs: (277)
+msgid "If enabled matching braces are highlighted, and non-matching ones marked red."
+msgstr "Etkinleştirilirse eşleşen ayraçlar vurgulanır, eşleşmeyenler ise kırmızıyla işaretlenir."
+
+#. Resource IDs: (271)
+msgid "If set to true, the scrollbar acts as a document bar. Set to false to get a normal scrollbar."
+msgstr "True olarak ayarlanırsa kaydırma çubuğu belge çubuğu gibi davranır. Normal kaydırma çubuğu için false yapın."
+
+#. Resource IDs: (214)
+msgid "Ignore"
+msgstr "Yoksay"
+
+#. Resource IDs: (1079)
+msgid "Ignore &case."
+msgstr "Büyük/küçük harfi &yoksay."
+
+#. Resource IDs: (216)
+msgid "Ignore word for this session"
+msgstr "Sözcüğü bu oturum için yoksay"
+
+#. Resource IDs: (262)
+msgid ""
+"Import\n"
+"The lexer file is imported. Restart BowPad to use the new lexer."
+msgstr ""
+"İçe Aktar\n"
+"Sözdizimi çözümleyici dosyası içe aktarıldı. Yeni çözümleyiciyi kullanmak için BowPad'i yeniden başlatın."
+
+#. Resource IDs: (60635, 60636)
+msgid "Include uppercase"
+msgstr "Büyük harfleri dahil et"
+
+#. Resource IDs: (60637)
+msgid "Include words that are all CAPS or have uppercase letters in the middle"
+msgstr "Tamamı BÜYÜK HARF olan veya ortasında büyük harf bulunan sözcükleri dahil eder"
+
+#. Resource IDs: (60575, 60576, 60577)
+msgid "Init Folding Margin"
+msgstr "Katlama Kenar Boşluğunu Başlat"
+
+#. Resource IDs: (181)
+msgid "Insert"
+msgstr "Ekle"
+
+#. Resource IDs: (206)
+msgid "Insert Tabs or Spaces"
+msgstr "Sekme veya Boşluk Ekle"
+
+#. Resource IDs: (60094)
+msgid "Inserts the content of the clipboard at the cursor position"
+msgstr "Pano içeriğini imleç konumuna yapıştırır"
+
+#. Resource IDs: (60099)
+msgid "Inserts the html content of the clipboard at the cursor position"
+msgstr "Panonun HTML içeriğini imleç konumuna yapıştırır"
+
+#. Resource IDs: (193)
+#, c-format
+msgid "Installation of plugin \"%s\" failed!"
+msgstr "\"%s\" eklentisinin kurulumu başarısız oldu!"
+
+#. Resource IDs: (191)
+msgid "Installed Version"
+msgstr "Yüklü Sürüm"
+
+#. Resource IDs: (1021)
+msgid "Italic"
+msgstr "İtalik"
+
+#. Resource IDs: (60275)
+msgid "JL"
+msgstr "JL"
+
+#. Resource IDs: (60274, 60276)
+msgid "Join Lines"
+msgstr "Satırları Birleştir"
+
+#. Resource IDs: (60277)
+msgid "Join selected lines to one long line"
+msgstr "Seçili satırları tek bir uzun satırda birleştirir"
+
+#. Resource IDs: (125)
+msgid ""
+"Keep the document\n"
+"The document is kept open."
+msgstr ""
+"Belgeyi tut\n"
+"Belge açık tutulur."
+
+#. Resource IDs: (60139)
+msgid "LA"
+msgstr "LA"
+
+#. Resource IDs: (60286)
+msgid "LD"
+msgstr "LD"
+
+#. Resource IDs: (60151)
+msgid "LEX"
+msgstr "LEX"
+
+#. Resource IDs: (60162)
+msgid "LF"
+msgstr "LF"
+
+#. Resource IDs: (60662)
+msgid "LR"
+msgstr "LR"
+
+#. Resource IDs: (60269, 60405, 60489)
+msgid "LS"
+msgstr "LS"
+
+#. Resource IDs: (60281)
+msgid "LU"
+msgstr "LU"
+
+#. Resource IDs: (60404, 60623)
+msgid "Language"
+msgstr "Dil"
+
+#. Resource IDs: (60152)
+msgid "Language Lexer"
+msgstr "Dil Sözdizimi Çözümleyici"
+
+#. Resource IDs: (138)
+msgid ""
+"Language selected.\n"
+"You need to restart BowPad for the changes to take effect."
+msgstr ""
+"Dil seçildi.\n"
+"Değişikliklerin etkili olması için BowPad'i yeniden başlatmanız gerekir."
+
+#. Resource IDs: (1132, 65535)
+msgid "Language:"
+msgstr "Dil:"
+
+#. Resource IDs: (60426)
+msgid "Launch in Chrome"
+msgstr "Chrome'da Başlat"
+
+#. Resource IDs: (60414, 60415)
+msgid "Launch in Edge"
+msgstr "Edge'de Başlat"
+
+#. Resource IDs: (60422, 60423)
+msgid "Launch in Firefox"
+msgstr "Firefox'ta Başlat"
+
+#. Resource IDs: (60427)
+msgid "Launch in Google Chrome"
+msgstr "Google Chrome'da Başlat"
+
+#. Resource IDs: (60418)
+msgid "Launch in IE"
+msgstr "IE'de Başlat"
+
+#. Resource IDs: (60419)
+msgid "Launch in Internet Explorer"
+msgstr "Internet Explorer'da Başlat"
+
+#. Resource IDs: (60434, 60435)
+msgid "Launch in Opera"
+msgstr "Opera'da Başlat"
+
+#. Resource IDs: (60430, 60431)
+msgid "Launch in Safari"
+msgstr "Safari'de Başlat"
+
+#. Resource IDs: (176)
+#, c-format
+msgid ""
+"Length in bytes: %ld (%s)\r\n"
+"Lines: %s"
+msgstr ""
+"Bayt cinsinden uzunluk: %ld (%s)\r\n"
+"Satırlar: %s"
+
+#. Resource IDs: (60150)
+msgid "Lexer"
+msgstr "Sözdizimi Çözümleyici"
+
+#. Resource IDs: (60392)
+msgid "Light"
+msgstr "Açık"
+
+#. Resource IDs: (60394)
+msgid "Light Theme"
+msgstr "Açık Tema"
+
+#. Resource IDs: (238)
+#, c-format
+msgid "Limit reached of %d matches found!"
+msgstr "Bulunan %d eşleşme sınırına ulaşıldı!"
+
+#. Resource IDs: (153)
+msgid "Line"
+msgstr "Satır"
+
+#. Resource IDs: (177)
+#, c-format
+msgid ""
+"Line : %s\r\n"
+"Column : %s\r\n"
+"Selection : %s | %s\r\n"
+"Matches: %s"
+msgstr ""
+"Satır : %s\r\n"
+"Sütun : %s\r\n"
+"Seçim : %s | %s\r\n"
+"Eşleşmeler: %s"
+
+#. Resource IDs: (60155)
+msgid "Line Endings"
+msgstr "Satır Sonları"
+
+#. Resource IDs: (154)
+msgid "Line Text"
+msgstr "Satır Metni"
+
+#. Resource IDs: (178)
+#, c-format
+msgid "Line endings: %s"
+msgstr "Satır sonları: %s"
+
+#. Resource IDs: (60261)
+msgid "Line handling"
+msgstr "Satır işleme"
+
+#. Resource IDs: (60125)
+msgid "Line numbers"
+msgstr "Satır numaraları"
+
+#. Resource IDs: (65535)
+msgid "Line:"
+msgstr "Satır:"
+
+#. Resource IDs: (250)
+#, c-format
+msgid "Line: %%c%06X%s%%r / %%c%06X%s%%r   Column: %%c%06X%s%%r"
+msgstr "Satır: %%c%06X%s%%r / %%c%06X%s%%r   Sütun: %%c%06X%s%%r"
+
+#. Resource IDs: (249)
+#, c-format
+msgid "Ln: %%c%06X%s%%r / %%c%06X%s%%r    Col: %%c%06X%s%%r"
+msgstr "St: %%c%06X%s%%r / %%c%06X%s%%r    Stn: %%c%06X%s%%r"
+
+#. Resource IDs: (60138, 60140)
+msgid "Load as"
+msgstr "Farklı yükle"
+
+#. Resource IDs: (60490)
+msgid "Load last session"
+msgstr "Son oturumu yükle"
+
+#. Resource IDs: (60495)
+msgid "Load last session on start"
+msgstr "Başlangıçta son oturumu yükle"
+
+#. Resource IDs: (60488)
+msgid "Load session"
+msgstr "Oturumu yükle"
+
+#. Resource IDs: (60493)
+msgid "Load session on start"
+msgstr "Başlangıçta oturumu yükle"
+
+#. Resource IDs: (236)
+msgid "Loading files..."
+msgstr "Dosyalar yükleniyor..."
+
+#. Resource IDs: (235)
+msgid "Loading session..."
+msgstr "Oturum yükleniyor..."
+
+#. Resource IDs: (60496)
+msgid "Loads all files automatically that were open the last time BowPad got closed"
+msgstr "BowPad en son kapatıldığında açık olan tüm dosyaları otomatik olarak yükler"
+
+#. Resource IDs: (60491)
+msgid "Loads all files that were open the last time BowPad got closed"
+msgstr "BowPad en son kapatıldığında açık olan tüm dosyaları yükler"
+
+#. Resource IDs: (60241, 60243)
+msgid "Lowercase"
+msgstr "Küçük Harf"
+
+#. Resource IDs: (60002, 60028)
+msgid "M"
+msgstr "M"
+
+#. Resource IDs: (60165)
+msgid "MAC"
+msgstr "MAC"
+
+#. Resource IDs: (60164)
+msgid "MAC (CR)"
+msgstr "MAC (CR)"
+
+#. Resource IDs: (60242, 60247)
+msgid "ML"
+msgstr "ML"
+
+#. Resource IDs: (60027)
+msgid "MRU List"
+msgstr "Son Kullanılanlar Listesi"
+
+#. Resource IDs: (60237)
+msgid "MU"
+msgstr "MU"
+
+#. Resource IDs: (1097)
+msgid "Mac (CR)"
+msgstr "Mac (CR)"
+
+#. Resource IDs: (60001)
+msgid "Main"
+msgstr "Ana Menü"
+
+#. Resource IDs: (112)
+msgid "Main Encodings"
+msgstr "Ana Kodlamalar"
+
+#. Resource IDs: (1008)
+msgid "Match &case"
+msgstr "&Büyük/küçük harf eşleştir"
+
+#. Resource IDs: (60385)
+msgid "Misc"
+msgstr "Çeşitli"
+
+#. Resource IDs: (60285)
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+#. Resource IDs: (60287)
+msgid "Move line down"
+msgstr "Satırı aşağı taşı"
+
+#. Resource IDs: (60282)
+msgid "Move line up"
+msgstr "Satırı yukarı taşı"
+
+#. Resource IDs: (60378)
+msgid "Move the caret to the next bookmark"
+msgstr "İmleci sonraki yer imine taşır"
+
+#. Resource IDs: (60383)
+msgid "Move the caret to the previous bookmark"
+msgstr "İmleci önceki yer imine taşır"
+
+#. Resource IDs: (222)
+msgid ""
+"Move the file\n"
+"The file tab is updated to the new path."
+msgstr ""
+"Dosyayı taşı\n"
+"Dosya sekmesi yeni yola göre güncellenir."
+
+#. Resource IDs: (60280)
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+#. Resource IDs: (218)
+msgid "Move/Copy File"
+msgstr "Dosyayı Taşı/Kopyala"
+
+#. Resource IDs: (60326)
+msgid "Moves the cursor to the specified line"
+msgstr "İmleci belirtilen satıra taşır"
+
+#. Resource IDs: (60331)
+msgid "Moves the cursor to the specified symbol"
+msgstr "İmleci belirtilen sembole taşır"
+
+#. Resource IDs: (60288)
+msgid "Moves the selected lines downwards"
+msgstr "Seçili satırları aşağı doğru taşır"
+
+#. Resource IDs: (60283)
+msgid "Moves the selected lines upwards"
+msgstr "Seçili satırları yukarı doğru taşır"
+
+#. Resource IDs: (60189)
+msgid "Moves to the next match of the last search"
+msgstr "Son aramanın bir sonraki eşleşmesine gider"
+
+#. Resource IDs: (60194)
+msgid "Moves to the previous match of the last search"
+msgstr "Son aramanın bir önceki eşleşmesine gider"
+
+#. Resource IDs: (60297, 60659)
+msgid "Multi-Edit"
+msgstr "Çoklu Düzenleme"
+
+#. Resource IDs: (281)
+#, c-format
+msgid "Multiedit: %%c%06X%s %%rmarkers"
+msgstr "Çoklu düzenleme: %%c%06X%s %%rişaretçiler"
+
+#. Resource IDs: (60033)
+msgid "N"
+msgstr "N"
+
+#. Resource IDs: (60175)
+msgid "NEXT"
+msgstr "NEXT"
+
+#. Resource IDs: (105)
+#, c-format
+msgid "New %d"
+msgstr "Yeni %d"
+
+#. Resource IDs: (60551, 60552)
+msgid "New Copy"
+msgstr "Yeni Kopya"
+
+#. Resource IDs: (237)
+msgid "New Corresponding Files."
+msgstr "Yeni Karşılık Gelen Dosyalar."
+
+#. Resource IDs: (60034)
+msgid "New Document"
+msgstr "Yeni Belge"
+
+#. Resource IDs: (60174, 60176, 60375)
+msgid "Next"
+msgstr "Sonraki"
+
+#. Resource IDs: (60377)
+msgid "Next Bookmark"
+msgstr "Sonraki Yer İmi"
+
+#. Resource IDs: (215)
+msgid "No corrections found!"
+msgstr "Düzeltme bulunamadı!"
+
+#. Resource IDs: (197)
+msgid "No files found."
+msgstr "Dosya bulunamadı."
+
+#. Resource IDs: (151)
+msgid "No functions found!"
+msgstr "İşlev bulunamadı!"
+
+#. Resource IDs: (234)
+msgid "No more occurrences to replace."
+msgstr "Değiştirilecek başka eşleşme yok."
+
+#. Resource IDs: (248)
+msgid "No plugins found. Check your internet connection."
+msgstr "Eklenti bulunamadı. İnternet bağlantınızı kontrol edin."
+
+#. Resource IDs: (188)
+msgid "No plugins loaded"
+msgstr "Yüklü eklenti yok"
+
+#. Resource IDs: (226)
+msgid "No search folder."
+msgstr "Arama klasörü yok."
+
+#. Resource IDs: (134)
+msgid ""
+"No updates available.\n"
+"You already have the current version."
+msgstr ""
+"Kullanılabilir güncelleme yok.\n"
+"Zaten en güncel sürüme sahipsiniz."
+
+#. Resource IDs: (60043)
+msgid "O"
+msgstr "O"
+
+#. Resource IDs: (1)
+msgid "OK"
+msgstr "Tamam"
+
+#. Resource IDs: (136)
+msgid "Online Languages"
+msgstr "Çevrimiçi Diller"
+
+#. Resource IDs: (60631, 60632)
+msgid "Only comments"
+msgstr "Yalnızca yorumlar"
+
+#. Resource IDs: (60442, 60443)
+msgid "Open Console"
+msgstr "Konsolu Aç"
+
+#. Resource IDs: (60438, 60439, 60525, 60526)
+msgid "Open Explorer"
+msgstr "Gezgini Aç"
+
+#. Resource IDs: (60543)
+msgid "Open File"
+msgstr "Dosya Aç"
+
+#. Resource IDs: (60544)
+msgid "Open File under cursor"
+msgstr "İmlecin altındaki dosyayı aç"
+
+#. Resource IDs: (60044)
+msgid "Open Files"
+msgstr "Dosyaları Aç"
+
+#. Resource IDs: (60677)
+msgid "Open corresponding File"
+msgstr "Karşılık gelen dosyayı aç"
+
+#. Resource IDs: (147)
+msgid ""
+"Open elevated\n"
+"BowPad is started again with elevated privileges."
+msgstr ""
+"Yükseltilmiş olarak aç\n"
+"BowPad yükseltilmiş ayrıcalıklarla yeniden başlatılır."
+
+#. Resource IDs: (182)
+#, c-format
+msgid "Open files: %d"
+msgstr "Açık dosyalar: %d"
+
+#. Resource IDs: (252)
+#, c-format
+msgid "Open tabs: %%c%06X%ld%%r"
+msgstr "Açık sekmeler: %%c%06X%ld%%r"
+
+#. Resource IDs: (253)
+#, c-format
+msgid "Open: %%c%06X%ld%%r"
+msgstr "Açık: %%c%06X%ld%%r"
+
+#. Resource IDs: (263)
+msgid ""
+"Open\n"
+"The lexer file is opened in BowPad, ready for editing."
+msgstr ""
+"Aç\n"
+"Sözdizimi çözümleyici dosyası BowPad'de düzenlemeye hazır olarak açılır."
+
+#. Resource IDs: (60045)
+msgid "Opens one or more files"
+msgstr "Bir veya daha fazla dosyayı açar"
+
+#. Resource IDs: (60444)
+msgid "Opens the Console at the current file location"
+msgstr "Geçerli dosya konumunda Konsolu açar"
+
+#. Resource IDs: (60440)
+msgid "Opens the Windows Explorer at the current file location"
+msgstr "Geçerli dosya konumunda Windows Gezgini'ni açar"
+
+#. Resource IDs: (60527)
+msgid "Opens the Windows Explorer at the current file path"
+msgstr "Geçerli dosya yolunda Windows Gezgini'ni açar"
+
+#. Resource IDs: (60535)
+msgid "Opens the config file to configure keyboard shortcuts for any command in BowPad"
+msgstr "BowPad'deki herhangi bir komut için klavye kısayollarını yapılandırmak üzere yapılandırma dosyasını açar"
+
+#. Resource IDs: (60678)
+msgid ""
+"Opens the corresponding file to the file in the current tab.\n"
+"(h/cpp, aspx/cs/vb)"
+msgstr ""
+"Geçerli sekmedeki dosyaya karşılık gelen dosyayı açar.\n"
+"(h/cpp, aspx/cs/vb)"
+
+#. Resource IDs: (60416)
+msgid "Opens the current file in Microsoft Edge browser"
+msgstr "Geçerli dosyayı Microsoft Edge tarayıcısında açar"
+
+#. Resource IDs: (60420)
+msgid "Opens the current file in Microsoft Internet Explorer"
+msgstr "Geçerli dosyayı Microsoft Internet Explorer tarayıcısında açar"
+
+#. Resource IDs: (60424)
+msgid "Opens the current file in the Firefox browser"
+msgstr "Geçerli dosyayı Firefox tarayıcısında açar"
+
+#. Resource IDs: (60428)
+msgid "Opens the current file in the Google Chrome browser"
+msgstr "Geçerli dosyayı Google Chrome tarayıcısında açar"
+
+#. Resource IDs: (60436)
+msgid "Opens the current file in the Opera browser"
+msgstr "Geçerli dosyayı Opera tarayıcısında açar"
+
+#. Resource IDs: (60432)
+msgid "Opens the current file in the Safari browser"
+msgstr "Geçerli dosyayı Safari tarayıcısında açar"
+
+#. Resource IDs: (60452)
+msgid "Opens the default browser to search Wikipedia for the selected text"
+msgstr "Seçili metni Vikipedi'de aramak için varsayılan tarayıcıyı açar"
+
+#. Resource IDs: (60448)
+msgid "Opens the default browser to search for the selected text"
+msgstr "Seçili metni aramak için varsayılan tarayıcıyı açar"
+
+#. Resource IDs: (60545)
+msgid "Opens the file/path that's at the cursor position"
+msgstr "İmleç konumundaki dosyayı/yolu açar"
+
+#. Resource IDs: (60316)
+msgid "Opens the printer setup dialog"
+msgstr "Yazıcı ayarları iletişim kutusunu açar"
+
+#. Resource IDs: (60003)
+msgid "Other"
+msgstr "Diğer"
+
+#. Resource IDs: (60333)
+msgid "Other operations"
+msgstr "Diğer işlemler"
+
+#. Resource IDs: (180)
+msgid "Overtype"
+msgstr "Üzerine Yaz"
+
+#. Resource IDs: (60301, 60304, 60307)
+msgid "P"
+msgstr "P"
+
+#. Resource IDs: (60314)
+msgid "PP"
+msgstr "PP"
+
+#. Resource IDs: (60170)
+msgid "PREV"
+msgstr "PREV"
+
+#. Resource IDs: (60319)
+msgid "PS"
+msgstr "PS"
+
+#. Resource IDs: (60318)
+msgid "Page Setup"
+msgstr "Sayfa Yapısı"
+
+#. Resource IDs: (60091)
+msgid "Paste"
+msgstr "Yapıştır"
+
+#. Resource IDs: (60096)
+msgid "Paste Html"
+msgstr "HTML Yapıştır"
+
+#. Resource IDs: (282)
+msgid "Path"
+msgstr "Yol"
+
+#. Resource IDs: (232)
+msgid "Please wait."
+msgstr "Lütfen bekleyin."
+
+#. Resource IDs: (189)
+msgid "Plugin Name"
+msgstr "Eklenti Adı"
+
+#. Resource IDs: (60562)
+msgid "Plugin commands"
+msgstr "Eklenti komutları"
+
+#. Resource IDs: (60555, 60561)
+msgid "Plugins"
+msgstr "Eklentiler"
+
+#. Resource IDs: (60079)
+msgid "Prevents editing the file"
+msgstr "Dosyanın düzenlenmesini engeller"
+
+#. Resource IDs: (60169, 60171, 60380)
+msgid "Previous"
+msgstr "Önceki"
+
+#. Resource IDs: (60382)
+msgid "Previous Bookmark"
+msgstr "Önceki Yer İmi"
+
+#. Resource IDs: (60300, 60303, 60306, 60309)
+msgid "Print"
+msgstr "Yazdır"
+
+#. Resource IDs: (60320)
+msgid "Print Page Setup"
+msgstr "Yazdırma Sayfa Yapısı"
+
+#. Resource IDs: (60310)
+msgid "Print now"
+msgstr "Şimdi yazdır"
+
+#. Resource IDs: (60313, 60315)
+msgid "Print setup"
+msgstr "Yazdırma ayarları"
+
+#. Resource IDs: (1082)
+msgid "R&eplace with:"
+msgstr "&Yeni değer:"
+
+#. Resource IDs: (60355)
+msgid "RELOAD"
+msgstr "RELOAD"
+
+#. Resource IDs: (256)
+msgid "Reading order (left-to-right or right-to-left)"
+msgstr "Okuma yönü (soldan sağa veya sağdan sola)"
+
+#. Resource IDs: (60076)
+msgid "Readonly"
+msgstr "Salt okunur"
+
+#. Resource IDs: (209)
+msgid "Recently Used Encodings"
+msgstr "Son Kullanılan Kodlamalar"
+
+#. Resource IDs: (60107, 60109)
+msgid "Redo"
+msgstr "Yinele"
+
+#. Resource IDs: (60110)
+msgid "Redo what was undone before"
+msgstr "Daha önce geri alınan işlemi yineler"
+
+#. Resource IDs: (157)
+msgid "Regex expression is invalid!"
+msgstr "Düzenli ifade (Regex) geçersiz!"
+
+#. Resource IDs: (156)
+msgid "Regex expression is valid"
+msgstr "Düzenli ifade (Regex) geçerli"
+
+#. Resource IDs: (1009)
+msgid "Regex mode"
+msgstr "Düzenli ifade (Regex) modu"
+
+#. Resource IDs: (60681, 60682)
+msgid "Register Win11 Context Menu"
+msgstr "Win11 Bağlam Menüsüne Kaydet"
+
+#. Resource IDs: (60683)
+msgid "Registers BowPad in the Windows 11 context menu"
+msgstr "BowPad'i Windows 11 bağlam menüsüne kaydeder"
+
+#. Resource IDs: (60356)
+msgid "Reload"
+msgstr "Yeniden Yükle"
+
+#. Resource IDs: (120)
+msgid ""
+"Reload document\n"
+"The document is refreshed from disk."
+msgstr ""
+"Belgeyi yeniden yükle\n"
+"Belge diskten yenilenir."
+
+#. Resource IDs: (121)
+msgid ""
+"Reload document\n"
+"The unsaved modifications are lost."
+msgstr ""
+"Belgeyi yeniden yükle\n"
+"Kaydedilmemiş değişiklikler kaybolur."
+
+#. Resource IDs: (60357)
+msgid "Reload the file from disk"
+msgstr "Dosyayı diskten yeniden yükler"
+
+#. Resource IDs: (166)
+msgid ""
+"Reload\n"
+"The unsaved modifications will be lost!"
+msgstr ""
+"Yeniden Yükle\n"
+"Kaydedilmemiş değişiklikler kaybolacaktır!"
+
+#. Resource IDs: (60664)
+msgid "Remove all empty lines or lines with only whitespace"
+msgstr "Tüm boş satırları veya yalnızca boşluk içeren satırları kaldırır"
+
+#. Resource IDs: (60661, 60663)
+msgid "Remove empty lines"
+msgstr "Boş satırları kaldır"
+
+#. Resource IDs: (60373)
+msgid "Removes all bookmarks from the current file"
+msgstr "Geçerli dosyadaki tüm yer imlerini kaldırır"
+
+#. Resource IDs: (60341)
+msgid "Removes whitespaces at the end of lines"
+msgstr "Satır sonlarındaki boşlukları kaldırır"
+
+#. Resource IDs: (1004, 160)
+msgid "Replace &All"
+msgstr "&Tümünü Değiştir"
+
+#. Resource IDs: (168)
+msgid "Replace &all in selection"
+msgstr "Seçimdeki &tümünü değiştir"
+
+#. Resource IDs: (175)
+msgid "Replace All In All &Tabs"
+msgstr "Tüm &Sekmelerdeki Tümünü Değiştir"
+
+#. Resource IDs: (1136)
+msgid "Reset lexer style to default"
+msgstr "Sözdizimi çözümleyici stilini varsayılana sıfırla"
+
+#. Resource IDs: (60217, 60219)
+msgid "Right margin"
+msgstr "Sağ kenar boşluğu"
+
+#. Resource IDs: (60411)
+msgid "Run"
+msgstr "Çalıştır"
+
+#. Resource IDs: (257)
+msgid "Run as Administrator"
+msgstr "Yönetici Olarak Çalıştır"
+
+#. Resource IDs: (60412)
+msgid "Runs various commands"
+msgstr "Çeşitli komutları çalıştırır"
+
+#. Resource IDs: (60048)
+msgid "S"
+msgstr "S"
+
+#. Resource IDs: (60210)
+msgid "SA"
+msgstr "SA"
+
+#. Resource IDs: (60494)
+msgid "SAL"
+msgstr "SAL"
+
+#. Resource IDs: (60499)
+msgid "SAS"
+msgstr "SAS"
+
+#. Resource IDs: (60291)
+msgid "SL"
+msgstr "SL"
+
+#. Resource IDs: (60213, 60350)
+msgid "ST"
+msgstr "ST"
+
+#. Resource IDs: (60061)
+msgid "Sa&ve as"
+msgstr "&Farklı kaydet"
+
+#. Resource IDs: (60052)
+msgid "Save &all"
+msgstr "&Tümünü kaydet"
+
+#. Resource IDs: (60049)
+msgid "Save File"
+msgstr "Dosyayı Kaydet"
+
+#. Resource IDs: (60054)
+msgid "Save Files"
+msgstr "Dosyaları Kaydet"
+
+#. Resource IDs: (60063)
+msgid "Save as"
+msgstr "Farklı kaydet"
+
+#. Resource IDs: (149)
+msgid ""
+"Save elevated\n"
+"BowPad is started again with elevated privileges."
+msgstr ""
+"Yükseltilmiş olarak kaydet\n"
+"BowPad yükseltilmiş ayrıcalıklarla yeniden başlatılır."
+
+#. Resource IDs: (119)
+msgid ""
+"Save modifications\n"
+"The modifications that were made outside BowPad are overwritten."
+msgstr ""
+"Değişiklikleri kaydet\n"
+"BowPad dışında yapılan değişikliklerin üzerine yazılır."
+
+#. Resource IDs: (60055)
+msgid "Saves all open files"
+msgstr "Açık olan tüm dosyaları kaydeder"
+
+#. Resource IDs: (60059)
+msgid "Saves changes automatically when the tab is switched or closed"
+msgstr "Sekme değiştirildiğinde veya kapatıldığında değişiklikleri otomatik olarak kaydeder"
+
+#. Resource IDs: (60050)
+msgid "Saves the current tab"
+msgstr "Geçerli sekmeyi kaydeder"
+
+#. Resource IDs: (1100)
+msgid "Scintilla"
+msgstr "Scintilla"
+
+#. Resource IDs: (270)
+msgid "Scrollbar style"
+msgstr "Kaydırma çubuğu stili"
+
+#. Resource IDs: (60446, 60447)
+msgid "Search Web"
+msgstr "Web'de Ara"
+
+#. Resource IDs: (60450, 60451)
+msgid "Search Wikipedia"
+msgstr "Vikipedi'de Ara"
+
+#. Resource IDs: (60184)
+msgid "Search and/or replace text in documents/tabs"
+msgstr "Belgelerde/sekmelerde metin arar ve/veya değiştirir"
+
+#. Resource IDs: (227)
+msgid "Search folder not found."
+msgstr "Arama klasörü bulunamadı."
+
+#. Resource IDs: (144)
+msgid "Search text not found!"
+msgstr "Aranan metin bulunamadı!"
+
+#. Resource IDs: (60199)
+msgid "Searches for the next match of the selected text"
+msgstr "Seçili metnin bir sonraki eşleşmesini arar"
+
+#. Resource IDs: (211)
+#, c-format
+msgid "Searching in file '%s'"
+msgstr "'%s' dosyasında aranıyor"
+
+#. Resource IDs: (200)
+#, c-format
+msgid "Sel: %%c%06X%s%%r chars | %%c%06X%s%%r lines | %%c%06X%s%%r matches."
+msgstr "Seçim: %%c%06X%s%%r karakter | %%c%06X%s%%r satır | %%c%06X%s%%r eşleşme."
+
+#. Resource IDs: (60406)
+msgid "Select Language"
+msgstr "Dil Seçin"
+
+#. Resource IDs: (60209)
+msgid "Select all"
+msgstr "Tümünü seç"
+
+#. Resource IDs: (60407)
+msgid "Select the language for BowPad"
+msgstr "BowPad için dili seçin"
+
+#. Resource IDs: (251)
+#, c-format
+msgid "Selection: %%c%06X%s%%r chars | %%c%06X%s%%r lines | %%c%06X%s%%r matches."
+msgstr "Seçim: %%c%06X%s%%r karakter | %%c%06X%s%%r satır | %%c%06X%s%%r eşleşme."
+
+#. Resource IDs: (60390)
+msgid "Selects the UI theme"
+msgstr "Kullanıcı arayüzü temasını seçer"
+
+#. Resource IDs: (60403)
+msgid "Selects the UI theme according to the system setting"
+msgstr "Sistem ayarına göre kullanıcı arayüzü temasını seçer"
+
+#. Resource IDs: (60399)
+msgid "Selects the dark UI theme"
+msgstr "Koyu kullanıcı arayüzü temasını seçer"
+
+#. Resource IDs: (60625)
+msgid "Selects the language for the spell checker"
+msgstr "Yazım denetleyicisi için dili seçer"
+
+#. Resource IDs: (60395)
+msgid "Selects the light UI theme"
+msgstr "Açık kullanıcı arayüzü temasını seçer"
+
+#. Resource IDs: (60311)
+msgid "Sends the document to the default printer"
+msgstr "Belgeyi varsayılan yazıcıya gönderir"
+
+#. Resource IDs: (60037)
+msgid "Set Defaults"
+msgstr "Varsayılanları Ayarla"
+
+#. Resource IDs: (230)
+msgid "Set a new search folder."
+msgstr "Yeni bir arama klasörü belirle."
+
+#. Resource IDs: (60038)
+msgid "Set default encoding and EOL"
+msgstr "Varsayılan kodlamayı ve satır sonunu (EOL) ayarla"
+
+#. Resource IDs: (228)
+msgid "Set search folder to its containing folder."
+msgstr "Arama klasörünü bulunduğu klasör olarak ayarla."
+
+#. Resource IDs: (229)
+msgid "Set search folder to the current documents folder."
+msgstr "Arama klasörünü geçerli belgenin klasörü olarak ayarla."
+
+#. Resource IDs: (60153)
+msgid "Set the coloring according to the code language"
+msgstr "Renklendirmeyi kod diline göre ayarlar"
+
+#. Resource IDs: (60039)
+msgid "Set the default encoding (e.g. ANSI, UTF-8, ...) and end-of-line style for new files"
+msgstr "Yeni dosyalar için varsayılan kodlamayı (örn. ANSI, UTF-8, ...) ve satır sonu stilini ayarlar"
+
+#. Resource IDs: (60254)
+msgid "Set the number of columns for one tabulator."
+msgstr "Bir sekme (Tab) için sütun sayısını ayarlar."
+
+#. Resource IDs: (60321)
+msgid "Set up print margins, page size, page orientation"
+msgstr "Yazdırma kenar boşluklarını, sayfa boyutunu ve sayfa yönünü ayarlar"
+
+#. Resource IDs: (60220)
+msgid "Sets the column at which the vertical edge is shown, indicating the right margin. Set to 0 to hide it."
+msgstr "Sağ kenar boşluğunu gösteren dikey çizginin görüntüleneceği sütunu ayarlar. Gizlemek için 0 yapın."
+
+#. Resource IDs: (266)
+msgid "Setting"
+msgstr "Ayar"
+
+#. Resource IDs: (60529, 60530)
+msgid "Show Properties"
+msgstr "Özellikleri Göster"
+
+#. Resource IDs: (60121)
+msgid "Show Whitespaces"
+msgstr "Boşlukları Göster"
+
+#. Resource IDs: (60680)
+msgid "Show clipboard history"
+msgstr "Pano geçmişini göster"
+
+#. Resource IDs: (60127)
+msgid "Show line numbers"
+msgstr "Satır numaralarını göster"
+
+#. Resource IDs: (60132)
+msgid "Show the file tree"
+msgstr "Dosya ağacını göster"
+
+#. Resource IDs: (60486)
+msgid "Shows a dialog to configure custom commands"
+msgstr "Özel komutları yapılandırmak için bir iletişim kutusu açar"
+
+#. Resource IDs: (60559)
+msgid "Shows a dialog to configure the installed plugins and install new plugins"
+msgstr "Yüklü eklentileri yapılandırmak ve yeni eklentiler yüklemek için bir iletişim kutusu açar"
+
+#. Resource IDs: (60506)
+msgid "Shows a list of functions/methods in the file to jump to"
+msgstr "Dosyada atlanabilecek işlevlerin/yöntemlerin listesini gösterir"
+
+#. Resource IDs: (60133)
+msgid "Shows or hides the file tree"
+msgstr "Dosya ağacını gösterir veya gizler"
+
+#. Resource IDs: (60571)
+msgid "Shows statistics about the current document"
+msgstr "Geçerli belgeyle ilgili istatistikleri gösterir"
+
+#. Resource IDs: (60531)
+msgid "Shows the Windows Explorer file properties dialog for the current file"
+msgstr "Geçerli dosya için Windows Gezgini dosya özellikleri iletişim kutusunu gösterir"
+
+#. Resource IDs: (60567)
+msgid "Shows the list of all opened tabs."
+msgstr "Açık olan tüm sekmelerin listesini gösterir."
+
+#. Resource IDs: (1130)
+msgid "Snippet Name/Key:"
+msgstr "Parçacık Adı/Anahtarı:"
+
+#. Resource IDs: (1134)
+msgid "Snippets"
+msgstr "Kod Parçacıkları"
+
+#. Resource IDs: (60290, 60292)
+msgid "Sort Lines"
+msgstr "Satırları Sırala"
+
+#. Resource IDs: (203)
+msgid "Sort Lines - Options"
+msgstr "Satırları Sırala - Seçenekler"
+
+#. Resource IDs: (60293)
+msgid "Sorts the current selection (normal or rectangular)."
+msgstr "Geçerli seçimi (normal veya dikdörtgen) sıralar."
+
+#. Resource IDs: (60349, 60351)
+msgid "Spaces to Tabs"
+msgstr "Boşlukları Sekmelere Dönüştür"
+
+#. Resource IDs: (60617)
+msgid "Spell Check"
+msgstr "Yazım Denetimi"
+
+#. Resource IDs: (60619, 60620, 60628)
+msgid "Spell checker"
+msgstr "Yazım denetleyicisi"
+
+#. Resource IDs: (60624)
+msgid "Spell checker language"
+msgstr "Yazım denetleyicisi dili"
+
+#. Resource IDs: (60268, 60270)
+msgid "Split Lines"
+msgstr "Satırları Böl"
+
+#. Resource IDs: (60271)
+msgid "Split long lines at the right window border"
+msgstr "Uzun satırları sağ pencere kenarından böler"
+
+#. Resource IDs: (1088)
+msgid "Status"
+msgstr "Durum"
+
+#. Resource IDs: (144)
+msgid "Style Configurator"
+msgstr "Stil Yapılandırıcı"
+
+#. Resource IDs: (60671)
+msgid "Style selection"
+msgstr "Stil seçimi"
+
+#. Resource IDs: (65535)
+msgid "Style:"
+msgstr "Stil:"
+
+#. Resource IDs: (65535)
+msgid "Styles"
+msgstr "Stiller"
+
+#. Resource IDs: (1012)
+msgid "Sub Folders"
+msgstr "Alt Klasörler"
+
+#. Resource IDs: (156, 60569)
+msgid "Summary"
+msgstr "Özet"
+
+#. Resource IDs: (60400)
+msgid "System"
+msgstr "Sistem"
+
+#. Resource IDs: (196)
+msgid "System Includes"
+msgstr "Sistem Dahil Etmeleri (Includes)"
+
+#. Resource IDs: (60402)
+msgid "System Theme"
+msgstr "Sistem Teması"
+
+#. Resource IDs: (60339)
+msgid "T"
+msgstr "T"
+
+#. Resource IDs: (60397)
+msgid "TD"
+msgstr "TD"
+
+#. Resource IDs: (60393)
+msgid "TL"
+msgstr "TL"
+
+#. Resource IDs: (60252, 60345, 60401)
+msgid "TS"
+msgstr "TS"
+
+#. Resource IDs: (60388)
+msgid "TT"
+msgstr "TT"
+
+#. Resource IDs: (60566)
+msgid "Tab List"
+msgstr "Sekme Listesi"
+
+#. Resource IDs: (60251, 60253)
+msgid "Tab Size"
+msgstr "Sekme Boyutu"
+
+#. Resource IDs: (60565)
+msgid "Tabs"
+msgstr "Sekmeler"
+
+#. Resource IDs: (60344, 60346)
+msgid "Tabs to Spaces"
+msgstr "Sekmeleri Boşluklara Dönüştür"
+
+#. Resource IDs: (60672)
+msgid "Tail -f"
+msgstr "Tail -f"
+
+#. Resource IDs: (117)
+#, c-format
+msgid "The document '%s' was modified outside of BowPad, but there are unsaved changes in the document."
+msgstr "'%s' belgesi BowPad dışında değiştirildi ancak belgede kaydedilmemiş değişiklikler var."
+
+#. Resource IDs: (118)
+#, c-format
+msgid "The document '%s' was modified outside of BowPad."
+msgstr "'%s' belgesi BowPad dışında değiştirildi."
+
+#. Resource IDs: (124)
+#, c-format
+msgid "The document '%s' was removed outside of BowPad."
+msgstr "'%s' belgesi BowPad dışında kaldırıldı."
+
+#. Resource IDs: (162)
+#, c-format
+msgid "The file '%s' does not exist. Do you want to create it?"
+msgstr "'%s' dosyası mevcut değil. Oluşturmak istiyor musunuz?"
+
+#. Resource IDs: (184)
+msgid "The file is marked as read only. Are you sure you want to edit this file?"
+msgstr "Dosya salt okunur olarak işaretlenmiş. Bu dosyayı düzenlemek istediğinizden emin misiniz?"
+
+#. Resource IDs: (183)
+msgid "The file is write protected"
+msgstr "Dosya yazma korumalı"
+
+#. Resource IDs: (60387, 60389)
+msgid "Theme"
+msgstr "Tema"
+
+#. Resource IDs: (60246, 60248)
+msgid "Titlecase"
+msgstr "Başlık Düzeni (İlk Harfler Büyük)"
+
+#. Resource IDs: (60367)
+msgid "Toggle Bookmark"
+msgstr "Yer İmini Aç/Kapat"
+
+#. Resource IDs: (60368)
+msgid "Toggle a bookmark on the current line"
+msgstr "Geçerli satırda yer imini açar/kapatır"
+
+#. Resource IDs: (60584, 60585)
+msgid "Toggle folding all"
+msgstr "Tüm katlamaları aç/kapat"
+
+#. Resource IDs: (60587, 60588)
+msgid "Toggle level 0"
+msgstr "Düzey 0'ı aç/kapat"
+
+#. Resource IDs: (60590, 60591)
+msgid "Toggle level 1"
+msgstr "Düzey 1'i aç/kapat"
+
+#. Resource IDs: (60593, 60594)
+msgid "Toggle level 2"
+msgstr "Düzey 2'yi aç/kapat"
+
+#. Resource IDs: (60596, 60597)
+msgid "Toggle level 3"
+msgstr "Düzey 3'ü aç/kapat"
+
+#. Resource IDs: (60599, 60600)
+msgid "Toggle level 4"
+msgstr "Düzey 4'ü aç/kapat"
+
+#. Resource IDs: (60602, 60603)
+msgid "Toggle level 5"
+msgstr "Düzey 5'i aç/kapat"
+
+#. Resource IDs: (60605, 60606)
+msgid "Toggle level 6"
+msgstr "Düzey 6'yı aç/kapat"
+
+#. Resource IDs: (60608, 60609)
+msgid "Toggle level 7"
+msgstr "Düzey 7'yi aç/kapat"
+
+#. Resource IDs: (60611, 60612)
+msgid "Toggle level 8"
+msgstr "Düzey 8'i aç/kapat"
+
+#. Resource IDs: (60614, 60615)
+msgid "Toggle level 9"
+msgstr "Düzey 9'u aç/kapat"
+
+#. Resource IDs: (1078)
+msgid "Treat digits as &numbers."
+msgstr "Rakamları &sayı olarak değerlendir."
+
+#. Resource IDs: (60338, 60340)
+msgid "Trim Whitespaces"
+msgstr "Boşlukları Kırp"
+
+#. Resource IDs: (132)
+msgid "Turn off automatic update checks"
+msgstr "Otomatik güncelleme denetimlerini kapat"
+
+#. Resource IDs: (60128)
+msgid "Turns showing the line numbers on/off"
+msgstr "Satır numaralarını göstermeyi açar/kapatır"
+
+#. Resource IDs: (60122)
+msgid ""
+"Turns showing whitespaces on/off.\n"
+"Hold down the Shift key to show EOLs as well."
+msgstr ""
+"Boşlukları göstermeyi açar/kapatır.\n"
+"Satır sonlarını (EOL) da göstermek için Shift tuşunu basılı tutun."
+
+#. Resource IDs: (179)
+#, c-format
+msgid "Typing mode: %s"
+msgstr "Yazma modu: %s"
+
+#. Resource IDs: (60014)
+msgid "U"
+msgstr "U"
+
+#. Resource IDs: (60257)
+msgid "UT"
+msgstr "UT"
+
+#. Resource IDs: (1074)
+msgid "UTF-16 Big Endian"
+msgstr "UTF-16 Big Endian"
+
+#. Resource IDs: (1073)
+msgid "UTF-16 Little Endian"
+msgstr "UTF-16 Little Endian"
+
+#. Resource IDs: (1076)
+msgid "UTF-32 Big Endian"
+msgstr "UTF-32 Big Endian"
+
+#. Resource IDs: (1075)
+msgid "UTF-32 Little Endian"
+msgstr "UTF-32 Little Endian"
+
+#. Resource IDs: (1071)
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#. Resource IDs: (1072)
+msgid "UTF-8 with BOM"
+msgstr "BOM'lu UTF-8"
+
+#. Resource IDs: (60228, 60230)
+msgid "Uncomment"
+msgstr "Yorumu Kaldır"
+
+#. Resource IDs: (60231)
+msgid "Uncomments the selected text"
+msgstr "Seçili metindeki yorum işaretlerini kaldırır"
+
+#. Resource IDs: (1009)
+msgid "Underline"
+msgstr "Altı Çizili"
+
+#. Resource IDs: (60013, 60101, 60103)
+msgid "Undo"
+msgstr "Geri Al"
+
+#. Resource IDs: (60104)
+msgid "Undo the last change"
+msgstr "Son değişikliği geri alır"
+
+#. Resource IDs: (1096, 60161)
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#. Resource IDs: (60684, 60685)
+msgid "Unregister Win11 Context Menu"
+msgstr "Win11 Bağlam Menüsü Kaydını Kaldır"
+
+#. Resource IDs: (60686)
+msgid "Unregisters BowPad from the Windows 11 context menu"
+msgstr "BowPad'in Windows 11 bağlam menüsü kaydını kaldırır"
+
+#. Resource IDs: (111)
+msgid "Unsaved modifications"
+msgstr "Kaydedilmemiş değişiklikler"
+
+#. Resource IDs: (60236, 60238)
+msgid "Uppercase"
+msgstr "Büyük Harf"
+
+#. Resource IDs: (155)
+msgid "Use $0 for the whole match, and $1..$99 for group matches."
+msgstr "Tam eşleşme için $0, grup eşleşmeleri için $1..$99 kullanın."
+
+#. Resource IDs: (60256, 60258)
+msgid "Use Tabs"
+msgstr "Sekme Kullan"
+
+#. Resource IDs: (1133)
+msgid "Use ^nPlaceHolder^ to mark a placeholder token, use ^0^ to mark the insertion point at the end."
+msgstr "Yer tutucu belirtecini işaretlemek için ^nPlaceHolder^, sondaki ekleme noktasını işaretlemek için ^0^ kullanın."
+
+#. Resource IDs: (195)
+msgid "User Includes"
+msgstr "Kullanıcı Dahil Etmeleri (Includes)"
+
+#. Resource IDs: (60004, 60017, 60092)
+msgid "V"
+msgstr "V"
+
+#. Resource IDs: (60020, 60218)
+msgid "VE"
+msgstr "VE"
+
+#. Resource IDs: (267)
+msgid "Value"
+msgstr "Değer"
+
+#. Resource IDs: (190)
+msgid "Version"
+msgstr "Sürüm"
+
+#. Resource IDs: (60019)
+msgid "Vertical Edge"
+msgstr "Dikey Kenar"
+
+#. Resource IDs: (60016)
+msgid "View"
+msgstr "Görünüm"
+
+#. Resource IDs: (1026)
+msgid "Visit our Website"
+msgstr "Web Sitemizi Ziyaret Edin"
+
+#. Resource IDs: (60114, 60336)
+msgid "W"
+msgstr "W"
+
+#. Resource IDs: (60126)
+msgid "WL"
+msgstr "WL"
+
+#. Resource IDs: (60120, 60640)
+msgid "WS"
+msgstr "WS"
+
+#. Resource IDs: (1059)
+msgid "Web Search:"
+msgstr "Web Araması:"
+
+#. Resource IDs: (261)
+#, c-format
+msgid "What do you want to do with the BowPad lexer file \"%s\"?"
+msgstr "\"%s\" BowPad sözdizimi çözümleyici dosyasıyla ne yapmak istiyorsunuz?"
+
+#. Resource IDs: (1094)
+msgid "When loading, prefer utf8 over ANSI/Local"
+msgstr "Yüklerken ANSI/Yerel yerine UTF-8'i tercih et"
+
+#. Resource IDs: (60119)
+msgid "Whitespace"
+msgstr "Boşluk"
+
+#. Resource IDs: (60335)
+msgid "Whitespaces"
+msgstr "Boşluklar"
+
+#. Resource IDs: (1095, 60158)
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#. Resource IDs: (60113, 60115)
+msgid "Wrap Lines"
+msgstr "Satırları Kaydır"
+
+#. Resource IDs: (143)
+msgid "Wrap around."
+msgstr "Başa sar."
+
+#. Resource IDs: (60116)
+msgid "Wrap lines at the end of the window"
+msgstr "Satırları pencere sonunda kaydırır"
+
+#. Resource IDs: (60078)
+msgid "Write protected"
+msgstr "Yazma korumalı"
+
+#. Resource IDs: (60030, 60087)
+msgid "X"
+msgstr "X"
+
+#. Resource IDs: (60108)
+msgid "Y"
+msgstr "Y"
+
+#. Resource IDs: (142)
+msgid ""
+"You can use the following strings in the command line:\r\n"
+"$(LINE)\t\t\tThe line where the cursor is\r\n"
+"$(POS)\t\t\tthe position where the cursor is\r\n"
+"$(TAB_PATH)\t\tthe path to the file of the active tab\r\n"
+"$(TAB_NAME)\t\tthe file name without extension of the current tab\r\n"
+"$(TAB_EXT)\t\tthe file extension of the current tab\r\n"
+"$(TAB_DIR)\t\tthe directory of the file of the active tab\r\n"
+"$(SEL_TEXT)\t\tthe selected text or the word at the cursor position\r\n"
+"$(SEL_TEXT_ESCAPED)\tlike $(SEL_TEXT) but escaped, useful for urls"
+msgstr ""
+"Komut satırında aşağıdaki dizeleri kullanabilirsiniz:\r\n"
+"$(LINE)\t\t\tİmlecin bulunduğu satır\r\n"
+"$(POS)\t\t\tİmlecin bulunduğu konum\r\n"
+"$(TAB_PATH)\t\tEtkin sekmedeki dosyanın yolu\r\n"
+"$(TAB_NAME)\t\tGeçerli sekmenin uzantısız dosya adı\r\n"
+"$(TAB_EXT)\t\tGeçerli sekmenin dosya uzantısı\r\n"
+"$(TAB_DIR)\t\tEtkin sekmedeki dosyanın dizini\r\n"
+"$(SEL_TEXT)\t\tSeçili metin veya imleç konumundaki sözcük\r\n"
+"$(SEL_TEXT_ESCAPED)\t$(SEL_TEXT) ile aynıdır ancak kaçış karakterli halidir, URL'ler için kullanışlıdır"
+
+#. Resource IDs: (192)
+msgid "You have to restart BowPad for the plugin changes to take effect."
+msgstr "Eklenti değişikliklerinin etkili olması için BowPad'i yeniden başlatmanız gerekir."
+
+#. Resource IDs: (60102)
+msgid "Z"
+msgstr "Z"
+
+#. Resource IDs: (208)
+#, c-format
+msgid "Zoom: %%c%06X%d%%r%%"
+msgstr "Yakınlaştırma: %%c%06X%d%%r%%"
+
+#. Resource IDs: (1071, 1090, 1091)
+msgid "^"
+msgstr "^"
+
+#. Resource IDs: (65535)
+msgid "background:"
+msgstr "arka plan:"
+
+#. Resource IDs: (1102)
+msgid "capture expression:"
+msgstr "yakalama ifadesi:"
+
+#. Resource IDs: (269)
+msgid "checks for new versions of BowPad once a week"
+msgstr "haftada bir kez yeni BowPad sürümlerini denetler"
+
+#. Resource IDs: (278)
+msgid "click to copy to clipboard"
+msgstr "panoya kopyalamak için tıklayın"
+
+#. Resource IDs: (60655, 60656)
+msgid "configure advanced settings"
+msgstr "gelişmiş ayarları yapılandır"
+
+#. Resource IDs: (60652)
+msgid "configure autocompletion words and code snippets"
+msgstr "otomatik tamamlama sözcüklerini ve kod parçacıklarını yapılandır"
+
+#. Resource IDs: (1105)
+msgid "dot matches newline"
+msgstr "nokta yeni satırla eşleşir"
+
+#. Resource IDs: (60647)
+msgid "enable autocompletion"
+msgstr "otomatik tamamlamayı etkinleştir"
+
+#. Resource IDs: (60648)
+msgid "enable/disable autocompletion when editing"
+msgstr "düzenleme sırasında otomatik tamamlamayı etkinleştir/devre dışı bırak"
+
+#. Resource IDs: (65535)
+msgid "foreground:"
+msgstr "ön plan:"
+
+#. Resource IDs: (115)
+#, c-format
+msgid "from %ld to %ld"
+msgstr "%ld ile %ld arası"
+
+#. Resource IDs: (60177)
+msgid "go to the next cursor position"
+msgstr "sonraki imleç konumuna git"
+
+#. Resource IDs: (60172)
+msgid "go to the previous cursor position"
+msgstr "önceki imleç konumuna git"
+
+#. Resource IDs: (1113)
+msgid "hide lexer from dropdown"
+msgstr "sözdizimi çözümleyiciyi açılır listeden gizle"
+
+#. Resource IDs: (60639, 60641)
+msgid "indent wrapped lines"
+msgstr "kaydırılan satırları girintile"
+
+#. Resource IDs: (60642)
+msgid "indents wrapped sublines"
+msgstr "kaydırılan alt satırları girintiler"
+
+#. Resource IDs: (60687)
+msgid "no plugins loaded"
+msgstr "yüklü eklenti yok"
+
+#. Resource IDs: (1101)
+msgid "regular expression:"
+msgstr "düzenli ifade:"
+
+#. Resource IDs: (60455)
+msgid "runs the custom command 0"
+msgstr "özel komut 0'ı çalıştırır"
+
+#. Resource IDs: (60458)
+msgid "runs the custom command 1"
+msgstr "özel komut 1'i çalıştırır"
+
+#. Resource IDs: (60461)
+msgid "runs the custom command 2"
+msgstr "özel komut 2'yi çalıştırır"
+
+#. Resource IDs: (60464)
+msgid "runs the custom command 3"
+msgstr "özel komut 3'ü çalıştırır"
+
+#. Resource IDs: (60467)
+msgid "runs the custom command 4"
+msgstr "özel komut 4'ü çalıştırır"
+
+#. Resource IDs: (60470)
+msgid "runs the custom command 5"
+msgstr "özel komut 5'i çalıştırır"
+
+#. Resource IDs: (60473)
+msgid "runs the custom command 6"
+msgstr "özel komut 6'yı çalıştırır"
+
+#. Resource IDs: (60476)
+msgid "runs the custom command 7"
+msgstr "özel komut 7'yi çalıştırır"
+
+#. Resource IDs: (60479)
+msgid "runs the custom command 8"
+msgstr "özel komut 8'i çalıştırır"
+
+#. Resource IDs: (60482)
+msgid "runs the custom command 9"
+msgstr "özel komut 9'u çalıştırır"
+
+#. Resource IDs: (60586)
+msgid "toggles folding all levels in the whole document"
+msgstr "tüm belgedeki tüm düzeylerin katlanmasını açar/kapatır"
+
+#. Resource IDs: (60589)
+msgid "toggles folding at level 0 in the whole document"
+msgstr "tüm belgede düzey 0'daki katlamayı açar/kapatır"
+
+#. Resource IDs: (60592)
+msgid "toggles folding at level 1 in the whole document"
+msgstr "tüm belgede düzey 1'deki katlamayı açar/kapatır"
+
+#. Resource IDs: (60595)
+msgid "toggles folding at level 2 in the whole document"
+msgstr "tüm belgede düzey 2'deki katlamayı açar/kapatır"
+
+#. Resource IDs: (60598)
+msgid "toggles folding at level 3 in the whole document"
+msgstr "tüm belgede düzey 3'teki katlamayı açar/kapatır"
+
+#. Resource IDs: (60601)
+msgid "toggles folding at level 4 in the whole document"
+msgstr "tüm belgede düzey 4'teki katlamayı açar/kapatır"
+
+#. Resource IDs: (60604)
+msgid "toggles folding at level 5 in the whole document"
+msgstr "tüm belgede düzey 5'teki katlamayı açar/kapatır"
+
+#. Resource IDs: (60607)
+msgid "toggles folding at level 6 in the whole document"
+msgstr "tüm belgede düzey 6'daki katlamayı açar/kapatır"
+
+#. Resource IDs: (60610)
+msgid "toggles folding at level 7 in the whole document"
+msgstr "tüm belgede düzey 7'deki katlamayı açar/kapatır"
+
+#. Resource IDs: (60613)
+msgid "toggles folding at level 8 in the whole document"
+msgstr "tüm belgede düzey 8'deki katlamayı açar/kapatır"
+
+#. Resource IDs: (60616)
+msgid "toggles folding at level 9 in the whole document"
+msgstr "tüm belgede düzey 9'daki katlamayı açar/kapatır"
+
+#. Resource IDs: (280)
+msgid "too many files to show ({0})"
+msgstr "gösterilecek çok fazla dosya var ({0})"
+
+#. Resource IDs: (60580)
+msgid "turn on folding"
+msgstr "katlamayı aç"
+
+#. Resource IDs: (60583)
+msgid "turns off folding"
+msgstr "katlamayı kapat"
+
+#. Resource IDs: (60666)
+msgid "with style 1"
+msgstr "stil 1 ile"
+
+#. Resource IDs: (60667)
+msgid "with style 2"
+msgstr "stil 2 ile"
+
+#. Resource IDs: (60668)
+msgid "with style 3"
+msgstr "stil 3 ile"
+
+#. Resource IDs: (60669)
+msgid "with style 4"
+msgstr "stil 4 ile"
+
+#. Resource IDs: (258)
+#, c-format
+msgid "{ %d lines }"
+msgstr "{ %d satır }"
