@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
+
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
@@ -34,12 +34,12 @@ msgstr ""
 #. Resource IDs: (254)
 #, c-format
 msgid "%%i%%c%06Xno selection"
-msgstr ""
+msgstr "%%i%%c%06Xseçim yok"
 
 #. Resource IDs: (224)
 #, c-format
 msgid "%d occurrences were replaced."
-msgstr ""
+msgstr "%d eşleşme değiştirildi."
 
 #. Resource IDs: (170)
 #, c-format
@@ -108,31 +108,31 @@ msgstr "&Tam sözcük"
 
 #. Resource IDs: (1074)
 msgid "."
-msgstr ""
+msgstr "."
 
 #. Resource IDs: (1069)
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #. Resource IDs: (1080)
 msgid "<"
-msgstr ""
+msgstr "<"
 
 #. Resource IDs: (133)
 msgid "<a href=\"http://tools.stefankueng.com/BowPad_history.html\">Full details about this update</a>"
-msgstr ""
+msgstr "<a href=\"http://tools.stefankueng.com/BowPad_history.html\">Bu güncelleme hakkında tüm ayrıntılar</a>"
 
 #. Resource IDs: (1135)
 msgid "<a>(?)</a>"
-msgstr ""
+msgstr "<a>(?)</a>"
 
 #. Resource IDs: (60053)
 msgid "A"
-msgstr ""
+msgstr "A"
 
 #. Resource IDs: (60539)
 msgid "AB"
-msgstr ""
+msgstr "AB"
 
 #. Resource IDs: (1070)
 msgid "ANSI / Local encoding"
@@ -275,11 +275,11 @@ msgstr "Yer İmleri"
 
 #. Resource IDs: (103)
 msgid "BowPad"
-msgstr ""
+msgstr "BowPad"
 
 #. Resource IDs: (130)
 msgid "BowPad Text Editor"
-msgstr ""
+msgstr "BowPad Metin Düzenleyici"
 
 #. Resource IDs: (260)
 msgid "BowPad lexer file"
@@ -1627,7 +1627,7 @@ msgstr "Çoklu Düzenleme"
 #. Resource IDs: (281)
 #, c-format
 msgid "Multiedit: %%c%06X%s %%rmarkers"
-msgstr "Çoklu düzenleme: %%c%06X%s %%rişaretçiler"
+msgstr "Çoklu düzenleme: %%c%06X%s %%r işaretçiler"
 
 #. Resource IDs: (60033)
 msgid "N"
