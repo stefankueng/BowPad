@@ -107,15 +107,15 @@ msgstr "&Parola intera"
 
 #. Resource IDs: (1074)
 msgid "."
-msgstr ""
+msgstr "."
 
 #. Resource IDs: (1069)
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #. Resource IDs: (1080)
 msgid "<"
-msgstr ""
+msgstr "<"
 
 #. Resource IDs: (133)
 msgid ""
@@ -127,19 +127,19 @@ msgstr ""
 
 #. Resource IDs: (60053)
 msgid "A"
-msgstr ""
+msgstr "A"
 
 #. Resource IDs: (60527)
 msgid "AB"
-msgstr ""
+msgstr "AB"
 
 #. Resource IDs: (1070)
 msgid "ANSI / Local encoding"
-msgstr ""
+msgstr "ANSI / Codifica locale"
 
 #. Resource IDs: (60062)
 msgid "AS"
-msgstr ""
+msgstr "AS"
 
 #. Resource IDs: (103)
 msgid "About BowPad"
@@ -159,7 +159,7 @@ msgstr ""
 
 #. Resource IDs: (265)
 msgid "Add to quick access toolbar"
-msgstr ""
+msgstr "Aggiungi alla barra di accesso rapido"
 
 #. Resource IDs: (217)
 msgid "Add word to dictionary"
@@ -167,7 +167,7 @@ msgstr "Aggiungi parola al dizionario"
 
 #. Resource IDs: (255, 60642)
 msgid "Advanced Settings"
-msgstr ""
+msgstr "Impostazioni avanzate"
 
 #. Resource IDs: (60551)
 msgid "All plugin commands are listed here"
@@ -183,7 +183,7 @@ msgstr "È disponibile un aggiornamento per BowPad"
 
 #. Resource IDs: (1126)
 msgid "Apply/Add"
-msgstr ""
+msgstr "Applica/Aggiungi"
 
 #. Resource IDs: (172)
 #, c-format
@@ -233,7 +233,7 @@ msgstr ""
 
 #. Resource IDs: (60633)
 msgid "Autocomplete"
-msgstr ""
+msgstr "Completamento automatico"
 
 #. Resource IDs: (135)
 msgid "Available Languages"
@@ -245,23 +245,23 @@ msgstr "Plugin disponibili"
 
 #. Resource IDs: (60371)
 msgid "BC"
-msgstr ""
+msgstr "BC"
 
 #. Resource IDs: (60376)
 msgid "BN"
-msgstr ""
+msgstr "BN"
 
 #. Resource IDs: (109)
 msgid "BOWPAD"
-msgstr ""
+msgstr "BOWPAD"
 
 #. Resource IDs: (60381)
 msgid "BP"
-msgstr ""
+msgstr "BP"
 
 #. Resource IDs: (60366)
 msgid "BT"
-msgstr ""
+msgstr "BT"
 
 #. Resource IDs: (1020)
 msgid "Bold"
@@ -277,7 +277,7 @@ msgstr "Segnalibri"
 
 #. Resource IDs: (103)
 msgid "BowPad"
-msgstr ""
+msgstr "BowPad"
 
 #. Resource IDs: (130)
 msgid "BowPad Text Editor"
@@ -289,31 +289,31 @@ msgstr "File lexer BowPad"
 
 #. Resource IDs: (60011, 60067, 60082)
 msgid "C"
-msgstr ""
+msgstr "C"
 
 #. Resource IDs: (60072, 60634)
 msgid "CA"
-msgstr ""
+msgstr "CA"
 
 #. Resource IDs: (60223)
 msgid "CC"
-msgstr ""
+msgstr "CC"
 
 #. Resource IDs: (60023)
 msgid "CO"
-msgstr ""
+msgstr "CO"
 
 #. Resource IDs: (60159)
 msgid "CR"
-msgstr ""
+msgstr "CR"
 
 #. Resource IDs: (60145)
 msgid "CT"
-msgstr ""
+msgstr "CT"
 
 #. Resource IDs: (60229)
 msgid "CU"
-msgstr ""
+msgstr "CU"
 
 #. Resource IDs: (2)
 msgid "Cancel"
@@ -389,8 +389,7 @@ msgstr ""
 "Verifica la presenza di errori solo nei commenti, nelle stringhe e nel testo"
 
 #. Resource IDs: (268)
-#, fuzzy
-#| msgid "Check for Updates"
+#
 msgid "Check for updates"
 msgstr "Verifica aggiornamenti"
 
@@ -415,10 +414,9 @@ msgid "Clipboard"
 msgstr "Appunti"
 
 #. Resource IDs: (2)
-#, fuzzy
-#| msgid "&Close"
+#
 msgid "Close"
-msgstr "&Chiudi"
+msgstr "Chiudi"
 
 #. Resource IDs: (60073)
 msgid "Close All Tabs"
@@ -462,7 +460,7 @@ msgstr "Chiude tutti i file aperti eccetto quello attuale"
 
 #. Resource IDs: (60397)
 msgid "Cmd"
-msgstr ""
+msgstr "Cmd"
 
 #. Resource IDs: (60022)
 msgid "Code"
@@ -470,7 +468,7 @@ msgstr "Codice"
 
 #. Resource IDs: (256)
 msgid "Code Snippets"
-msgstr ""
+msgstr "Frammenti di codice"
 
 #. Resource IDs: (113)
 msgid "Codepages/Character sets"
@@ -497,10 +495,9 @@ msgid "Comments the selected text"
 msgstr "Commenta il testo selezionato"
 
 #. Resource IDs: (60638, 60639)
-#, fuzzy
-#| msgid "Configure Styles"
+#
 msgid "Configure Code Snippets"
-msgstr "Configura stili"
+msgstr "Configura frammenti di codice"
 
 #. Resource IDs: (60522)
 msgid "Configure Keyboard Shortcuts"
@@ -718,11 +715,11 @@ msgstr ""
 
 #. Resource IDs: (60264)
 msgid "DD"
-msgstr ""
+msgstr "DD"
 
 #. Resource IDs: (60207)
 msgid "DEL"
-msgstr ""
+msgstr "DEL"
 
 #. Resource IDs: (60387, 60389)
 msgid "Dark Theme"
@@ -851,10 +848,9 @@ msgstr ""
 "Devi installare l'aggiornamento manualmente."
 
 #. Resource IDs: (275)
-#, fuzzy
-#| msgid "Toggle a bookmark on the current line"
+#
 msgid "Draws a frame around the current line"
-msgstr "Aggiungi/rimuovi un segnalibro sulla riga corrente"
+msgstr "Disegna una cornice attorno alla riga corrente"
 
 #. Resource IDs: (60263, 60265)
 msgid "Duplicate Line"
@@ -866,7 +862,7 @@ msgstr "Duplica la riga corrente"
 
 #. Resource IDs: (60006)
 msgid "E"
-msgstr ""
+msgstr "E"
 
 #. Resource IDs: (60029)
 msgid "E&xit"
@@ -874,15 +870,15 @@ msgstr "E&sci"
 
 #. Resource IDs: (60136)
 msgid "ENC"
-msgstr ""
+msgstr "ENC"
 
 #. Resource IDs: (60156)
 msgid "EOL"
-msgstr ""
+msgstr "EOL"
 
 #. Resource IDs: (60296)
 msgid "ES"
-msgstr ""
+msgstr "ES"
 
 #. Resource IDs: (60005)
 msgid "Edit"
@@ -910,7 +906,7 @@ msgstr ""
 
 #. Resource IDs: (273)
 msgid "Enables hardware acceleration for drawing"
-msgstr ""
+msgstr "Abilita l'accelerazione hardware per il disegno"
 
 #. Resource IDs: (60609)
 msgid "Enables/Disables the spell checker"
@@ -926,10 +922,9 @@ msgid "Encoding: %s"
 msgstr "Codifica: %s"
 
 #. Resource IDs: (264)
-#, fuzzy
-#| msgid "Command Name:"
+#
 msgid "Enter command name"
-msgstr "Nome comando:"
+msgstr "Inserisci il nome del comando"
 
 #. Resource IDs: (65535)
 msgid "Extension"
@@ -937,7 +932,7 @@ msgstr "Estensione"
 
 #. Resource IDs: (60008, 60026, 60182, 60202)
 msgid "F"
-msgstr ""
+msgstr "F"
 
 #. Resource IDs: (235)
 msgid "F&iles (e.g.: *.txt;*.dat):"
@@ -949,23 +944,23 @@ msgstr "C&artella da cercare"
 
 #. Resource IDs: (60187, 60492)
 msgid "FN"
-msgstr ""
+msgstr "FN"
 
 #. Resource IDs: (60192)
 msgid "FP"
-msgstr ""
+msgstr "FP"
 
 #. Resource IDs: (60077)
 msgid "FR"
-msgstr ""
+msgstr "FR"
 
 #. Resource IDs: (60197)
 msgid "FSN"
-msgstr ""
+msgstr "FSN"
 
 #. Resource IDs: (60131)
 msgid "FT"
-msgstr ""
+msgstr "FT"
 
 #. Resource IDs: (139)
 msgid "Failed to download the list of available languages."
@@ -1155,10 +1150,9 @@ msgid "Found: %d matches."
 msgstr "Trovato: %d corrispondenze"
 
 #. Resource IDs: (274)
-#, fuzzy
-#| msgid "Duplicates the current line"
+#
 msgid "Frame for current line"
-msgstr "Duplica la riga corrente"
+msgstr "Cornice per la riga corrente"
 
 #. Resource IDs: (203)
 #, c-format
@@ -1185,11 +1179,11 @@ msgstr "Funzioni"
 
 #. Resource IDs: (60324)
 msgid "GL"
-msgstr ""
+msgstr "GL"
 
 #. Resource IDs: (60329)
 msgid "GS"
-msgstr ""
+msgstr "GS"
 
 #. Resource IDs: (60204)
 msgid "Get captures of a regular expression from the current tab"
@@ -1209,30 +1203,34 @@ msgstr "Vai a"
 
 #. Resource IDs: (60025, 60097)
 msgid "H"
-msgstr ""
+msgstr "H"
 
 #. Resource IDs: (272)
 msgid "Hardware acceleration"
-msgstr ""
+msgstr "Accelerazione hardware"
 
 #. Resource IDs: (1113)
 msgid "Highlight all matches"
-msgstr ""
+msgstr "Evidenzia tutte le corrispondenze"
 
 #. Resource IDs: (276)
 msgid "Highlight matching braces"
-msgstr ""
+msgstr "Evidenzia le parentesi graffe corrispondenti"
 
 #. Resource IDs: (277)
 msgid ""
 "If enabled matching braces are highlighted, and non-matching ones marked red."
 msgstr ""
+"Se abilitato, le parentesi graffe corrispondenti vengono evidenziate e "
+"quelle senza corrispondenza vengono segnate in rosso."
 
 #. Resource IDs: (271)
 msgid ""
 "If set to true, the scrollbar acts as a document bar. Set to false to get a "
 "normal scrollbar."
 msgstr ""
+"Se impostato su true, la barra di scorrimento funziona come barra del "
+"documento. Imposta su false per una barra di scorrimento normale."
 
 #. Resource IDs: (214)
 msgid "Ignore"
@@ -1298,7 +1296,7 @@ msgstr "Corsivo"
 
 #. Resource IDs: (60275)
 msgid "JL"
-msgstr ""
+msgstr "JL"
 
 #. Resource IDs: (60274, 60276)
 msgid "Join Lines"
@@ -1318,27 +1316,27 @@ msgstr ""
 
 #. Resource IDs: (60139)
 msgid "LA"
-msgstr ""
+msgstr "LA"
 
 #. Resource IDs: (60286)
 msgid "LD"
-msgstr ""
+msgstr "LD"
 
 #. Resource IDs: (60151)
 msgid "LEX"
-msgstr ""
+msgstr "LEX"
 
 #. Resource IDs: (60162)
 msgid "LF"
-msgstr ""
+msgstr "LF"
 
 #. Resource IDs: (60269, 60393, 60477)
 msgid "LS"
-msgstr ""
+msgstr "LS"
 
 #. Resource IDs: (60281)
 msgid "LU"
-msgstr ""
+msgstr "LU"
 
 #. Resource IDs: (60392, 60611)
 msgid "Language"
@@ -1403,7 +1401,7 @@ msgstr ""
 
 #. Resource IDs: (60150)
 msgid "Lexer"
-msgstr ""
+msgstr "Lexer"
 
 #. Resource IDs: (238)
 #, c-format
@@ -1441,10 +1439,9 @@ msgid "Line endings: %s"
 msgstr "Fine della riga: %s"
 
 #. Resource IDs: (60261)
-#, fuzzy
-#| msgid "Line Endings"
+#
 msgid "Line handling"
-msgstr "Fine della riga"
+msgstr "Gestione delle righe"
 
 #. Resource IDs: (60125)
 msgid "Line numbers"
@@ -1510,19 +1507,19 @@ msgstr "Minuscole"
 
 #. Resource IDs: (60002, 60028)
 msgid "M"
-msgstr ""
+msgstr "M"
 
 #. Resource IDs: (60165)
 msgid "MAC"
-msgstr ""
+msgstr "MAC"
 
 #. Resource IDs: (60164)
 msgid "MAC (CR)"
-msgstr ""
+msgstr "MAC (CR)"
 
 #. Resource IDs: (60242, 60247)
 msgid "ML"
-msgstr ""
+msgstr "ML"
 
 #. Resource IDs: (60027)
 msgid "MRU List"
@@ -1530,11 +1527,11 @@ msgstr "File aperti di recente (lista MRU)"
 
 #. Resource IDs: (60237)
 msgid "MU"
-msgstr ""
+msgstr "MU"
 
 #. Resource IDs: (1097)
 msgid "Mac (CR)"
-msgstr ""
+msgstr "Mac (CR)"
 
 #. Resource IDs: (60001)
 msgid "Main"
@@ -1618,7 +1615,7 @@ msgstr "Modifica multipla"
 
 #. Resource IDs: (60033)
 msgid "N"
-msgstr ""
+msgstr "N"
 
 #. Resource IDs: (60175)
 msgid "NEXT"
@@ -1687,11 +1684,11 @@ msgstr ""
 
 #. Resource IDs: (60043)
 msgid "O"
-msgstr ""
+msgstr "O"
 
 #. Resource IDs: (1)
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. Resource IDs: (136)
 msgid "Online Languages"
@@ -1843,19 +1840,19 @@ msgstr "Sovrascrivi"
 
 #. Resource IDs: (60301, 60304, 60307)
 msgid "P"
-msgstr ""
+msgstr "P"
 
 #. Resource IDs: (60314)
 msgid "PP"
-msgstr ""
+msgstr "PP"
 
 #. Resource IDs: (60170)
 msgid "PREV"
-msgstr ""
+msgstr "PREV"
 
 #. Resource IDs: (60319)
 msgid "PS"
-msgstr ""
+msgstr "PS"
 
 #. Resource IDs: (60318)
 msgid "Page Setup"
@@ -1910,10 +1907,9 @@ msgid "Print now"
 msgstr "Stampa ora"
 
 #. Resource IDs: (60313, 60315)
-#, fuzzy
-#| msgid "Print Page Setup"
+#
 msgid "Print setup"
-msgstr "Imposta pagina di stampa"
+msgstr "Imposta stampa"
 
 #. Resource IDs: (1082)
 msgid "R&eplace with:"
@@ -2025,27 +2021,27 @@ msgstr "Esegue vari comandi"
 
 #. Resource IDs: (60048)
 msgid "S"
-msgstr ""
+msgstr "S"
 
 #. Resource IDs: (60210)
 msgid "SA"
-msgstr ""
+msgstr "SA"
 
 #. Resource IDs: (60482)
 msgid "SAL"
-msgstr ""
+msgstr "SAL"
 
 #. Resource IDs: (60487)
 msgid "SAS"
-msgstr ""
+msgstr "SAS"
 
 #. Resource IDs: (60291)
 msgid "SL"
-msgstr ""
+msgstr "SL"
 
 #. Resource IDs: (60213, 60350)
 msgid "ST"
-msgstr ""
+msgstr "ST"
 
 #. Resource IDs: (60061)
 msgid "Sa&ve as"
@@ -2098,11 +2094,11 @@ msgstr "Salva la scheda corrente"
 
 #. Resource IDs: (1100)
 msgid "Scintilla"
-msgstr ""
+msgstr "Scintilla"
 
 #. Resource IDs: (270)
 msgid "Scrollbar style"
-msgstr ""
+msgstr "Stile della barra di scorrimento"
 
 #. Resource IDs: (60434, 60435)
 msgid "Search Web"
@@ -2220,7 +2216,7 @@ msgstr ""
 
 #. Resource IDs: (266)
 msgid "Setting"
-msgstr ""
+msgstr "Impostazione"
 
 #. Resource IDs: (60517, 60518)
 msgid "Show Properties"
@@ -2276,11 +2272,11 @@ msgstr "Mostra la lista di tutte le schede aperte."
 
 #. Resource IDs: (1130)
 msgid "Snippet Name/Key:"
-msgstr ""
+msgstr "Nome/chiave del frammento:"
 
 #. Resource IDs: (1134)
 msgid "Snippets"
-msgstr ""
+msgstr "Frammenti"
 
 #. Resource IDs: (60290, 60292)
 msgid "Sort Lines"
@@ -2348,15 +2344,15 @@ msgstr "Include il sistema"
 
 #. Resource IDs: (60339)
 msgid "T"
-msgstr ""
+msgstr "T"
 
 #. Resource IDs: (60252, 60345)
 msgid "TS"
-msgstr ""
+msgstr "TS"
 
 #. Resource IDs: (60388)
 msgid "TT"
-msgstr ""
+msgstr "TT"
 
 #. Resource IDs: (60554)
 msgid "Tab List"
@@ -2500,31 +2496,31 @@ msgstr "Modalità digitazione: %s"
 
 #. Resource IDs: (60014)
 msgid "U"
-msgstr ""
+msgstr "U"
 
 #. Resource IDs: (60257)
 msgid "UT"
-msgstr ""
+msgstr "UT"
 
 #. Resource IDs: (1074)
 msgid "UTF-16 Big Endian"
-msgstr ""
+msgstr "UTF-16 Big Endian"
 
 #. Resource IDs: (1073)
 msgid "UTF-16 Little Endian"
-msgstr ""
+msgstr "UTF-16 Little Endian"
 
 #. Resource IDs: (1076)
 msgid "UTF-32 Big Endian"
-msgstr ""
+msgstr "UTF-32 Big Endian"
 
 #. Resource IDs: (1075)
 msgid "UTF-32 Little Endian"
-msgstr ""
+msgstr "UTF-32 Little Endian"
 
 #. Resource IDs: (1071)
 msgid "UTF-8"
-msgstr ""
+msgstr "UTF-8"
 
 #. Resource IDs: (1072)
 msgid "UTF-8 with BOM"
@@ -2552,7 +2548,7 @@ msgstr "Annulla ultima modifica"
 
 #. Resource IDs: (1096, 60161)
 msgid "Unix (LF)"
-msgstr ""
+msgstr "Unix (LF)"
 
 #. Resource IDs: (111)
 msgid "Unsaved modifications"
@@ -2576,6 +2572,8 @@ msgid ""
 "Use ^nPlaceHolder^ to mark a placeholder token, use ^0^ to mark the "
 "insertion point at the end."
 msgstr ""
+"Usa ^nPlaceHolder^ per indicare un segnaposto e ^0^ per indicare il punto di "
+"inserimento finale."
 
 #. Resource IDs: (195)
 msgid "User Includes"
@@ -2583,15 +2581,15 @@ msgstr "Include l'utente"
 
 #. Resource IDs: (60004, 60017, 60092)
 msgid "V"
-msgstr ""
+msgstr "V"
 
 #. Resource IDs: (60020, 60218)
 msgid "VE"
-msgstr ""
+msgstr "VE"
 
 #. Resource IDs: (267)
 msgid "Value"
-msgstr ""
+msgstr "Valore"
 
 #. Resource IDs: (190)
 msgid "Version"
@@ -2611,15 +2609,15 @@ msgstr "Visita il nostro sito Web"
 
 #. Resource IDs: (60114, 60336)
 msgid "W"
-msgstr ""
+msgstr "W"
 
 #. Resource IDs: (60126)
 msgid "WL"
-msgstr ""
+msgstr "WL"
 
 #. Resource IDs: (60120, 60628)
 msgid "WS"
-msgstr ""
+msgstr "WS"
 
 #. Resource IDs: (1059)
 msgid "Web Search:"
@@ -2644,7 +2642,7 @@ msgstr "Spazi vuoti"
 
 #. Resource IDs: (1095, 60158)
 msgid "Windows (CRLF)"
-msgstr ""
+msgstr "Windows (CRLF)"
 
 #. Resource IDs: (60113, 60115)
 msgid "Wrap Lines"
@@ -2664,11 +2662,11 @@ msgstr "Protezione da scrittura"
 
 #. Resource IDs: (60030, 60087)
 msgid "X"
-msgstr ""
+msgstr "X"
 
 #. Resource IDs: (60108)
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 #. Resource IDs: (142)
 msgid ""
@@ -2700,16 +2698,16 @@ msgstr "Devi riavviare BowPad affinché le modifiche al plugin abbiano effetto"
 
 #. Resource IDs: (60102)
 msgid "Z"
-msgstr ""
+msgstr "Z"
 
 #. Resource IDs: (208)
 #, c-format
 msgid "Zoom: %%c%06X%d%%r%%"
-msgstr ""
+msgstr "Zoom: %%c%06X%d%%r%%"
 
 #. Resource IDs: (1071, 1090, 1091)
 msgid "^"
-msgstr ""
+msgstr "^"
 
 #. Resource IDs: (65535)
 msgid "background:"
@@ -2721,21 +2719,24 @@ msgstr "cattura espressione:"
 
 #. Resource IDs: (269)
 msgid "checks for new versions of BowPad once a week"
-msgstr ""
+msgstr "verifica una volta alla settimana se ci sono nuove versioni di BowPad"
 
 #. Resource IDs: (114)
 msgid ""
 "click here to\n"
 "follow URL"
 msgstr ""
+"fai clic qui per\n"
+"aprire l'URL"
 
 #. Resource IDs: (60643, 60644)
 msgid "configure advanced settings"
-msgstr ""
+msgstr "configura le impostazioni avanzate"
 
 #. Resource IDs: (60640)
 msgid "configure autocompletion words and code snippets"
 msgstr ""
+"configura le parole del completamento automatico e i frammenti di codice"
 
 #. Resource IDs: (1105)
 msgid "dot matches newline"
@@ -2743,11 +2744,11 @@ msgstr "il punto corrisponde alla nuova riga"
 
 #. Resource IDs: (60635)
 msgid "enable autocompletion"
-msgstr ""
+msgstr "abilita il completamento automatico"
 
 #. Resource IDs: (60636)
 msgid "enable/disable autocompletion when editing"
-msgstr ""
+msgstr "abilita/disabilita il completamento automatico durante la modifica"
 
 #. Resource IDs: (65535)
 msgid "foreground:"
@@ -2768,21 +2769,20 @@ msgstr "vai alla posizione del cursore precedente"
 
 #. Resource IDs: (1113)
 msgid "hide lexer from dropdown"
-msgstr ""
+msgstr "nascondi il lexer dall'elenco a discesa"
 
 #. Resource IDs: (60627, 60629)
 msgid "indent wrapped lines"
-msgstr ""
+msgstr "rientra le righe a capo"
 
 #. Resource IDs: (60630)
 msgid "indents wrapped sublines"
-msgstr ""
+msgstr "fa rientrare le sottorighe a capo"
 
 #. Resource IDs: (60653)
-#, fuzzy
-#| msgid "No plugins loaded"
+#
 msgid "no plugins loaded"
-msgstr "Nessun plugin caricato"
+msgstr "nessun plugin caricato"
 
 #. Resource IDs: (1101)
 msgid "regular expression:"
