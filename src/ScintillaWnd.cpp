@@ -1567,8 +1567,15 @@ void CScintillaWnd::MarkSelectedWord(bool clear, bool edit)
 {
     static std::string    lastSelText;
     static Sci_PositionCR lastStopPosition = 0;
-    auto                  firstLine        = m_scintilla.FirstVisibleLine();
-    auto                  lastLine         = firstLine + m_scintilla.LinesOnScreen();
+    auto                  firstVisibleLine = m_scintilla.FirstVisibleLine();
+    auto                  lastVisibleLine  = firstVisibleLine + m_scintilla.LinesOnScreen();
+    // When line wrapping is enabled, FirstVisibleLine() and LinesOnScreen()
+    // refer to display (visible) lines. Translate them into document lines
+    // before calling PositionFromLine()/LineLength() with them, otherwise
+    // the positions become invalid (e.g. -1) once wrapping produces more
+    // display lines than the document has lines.
+    auto                  firstLine        = m_scintilla.DocLineFromVisible(firstVisibleLine);
+    auto                  lastLine         = m_scintilla.DocLineFromVisible(lastVisibleLine);
     auto                  startStylePos    = m_scintilla.PositionFromLine(firstLine);
     startStylePos                          = max(startStylePos, 0);
     auto endStylePos                       = m_scintilla.PositionFromLine(lastLine) + m_scintilla.LineLength(lastLine);
