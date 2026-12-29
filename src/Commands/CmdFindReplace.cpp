@@ -2888,10 +2888,19 @@ void CCmdFindReplace::ScintillaNotify(SCNotification* pScn)
 {
     if (pScn->nmhdr.code == SCN_UPDATEUI)
     {
-        LRESULT firstLine     = Scintilla().FirstVisibleLine();
-        LRESULT lastLine      = firstLine + Scintilla().LinesOnScreen();
+        LRESULT firstVisibleLine = Scintilla().FirstVisibleLine();
+        LRESULT lastVisibleLine  = firstVisibleLine + Scintilla().LinesOnScreen();
+        // When line wrapping is enabled, FirstVisibleLine() and LinesOnScreen()
+        // refer to display (visible) lines. Translate them into document lines
+        // before calling PositionFromLine()/LineLength() with them, otherwise
+        // the positions become invalid (e.g. -1) once wrapping produces more
+        // display lines than the document has lines.
+        LRESULT firstLine    = Scintilla().DocLineFromVisible(firstVisibleLine);
+        LRESULT lastLine     = Scintilla().DocLineFromVisible(lastVisibleLine);
         auto    startStylePos = Scintilla().PositionFromLine(firstLine);
-        auto    endStylePos   = Scintilla().PositionFromLine(lastLine) + Scintilla().LineLength(lastLine);
+        if (startStylePos < 0)
+            startStylePos = 0;
+        auto endStylePos   = Scintilla().PositionFromLine(lastLine) + Scintilla().LineLength(lastLine);
         if (endStylePos < 0)
             endStylePos = Scintilla().Length();
 

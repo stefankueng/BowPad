@@ -186,15 +186,25 @@ void CCmdSpellCheck::Check()
             Scintilla().SetWordChars(g_wordChars.c_str());
         // start at the first visible line and check all visible lines
         Scintilla::TextRangeFull textRange{};
-        auto                     firstLine = Scintilla().FirstVisibleLine();
-        auto                     lastLine  = firstLine + Scintilla().LinesOnScreen();
-        auto                     firstPos  = static_cast<Sci_Position>(Scintilla().PositionFromLine(firstLine));
+        auto firstVisibleLine = Scintilla().FirstVisibleLine();
+        auto lastVisibleLine  = firstVisibleLine + Scintilla().LinesOnScreen();
+        // When line wrapping is enabled, FirstVisibleLine() and LinesOnScreen()
+        // refer to display (visible) lines, which must be translated into
+        // document lines before PositionFromLine()/LineLength() are called
+        // with them. Without this translation the positions below become -1
+        // as soon as the visible line number exceeds the document's line count
+        // (e.g. a single very long line that is wrapped into many display lines).
+        auto firstLine = Scintilla().DocLineFromVisible(firstVisibleLine);
+        auto lastLine  = Scintilla().DocLineFromVisible(lastVisibleLine);
+        auto firstPos  = static_cast<Sci_Position>(Scintilla().PositionFromLine(firstLine));
+        if (firstPos < 0)
+            firstPos = 0;
         textRange.chrg.cpMin               = firstPos;
         textRange.chrg.cpMax               = textRange.chrg.cpMin;
         auto lastPos                       = Scintilla().PositionFromLine(lastLine) + Scintilla().LineLength(lastLine);
         auto textLength                    = Scintilla().Length();
-        if (lastPos < 0)
-            lastPos = textLength - textRange.chrg.cpMin;
+        if ((lastPos < 0) || (lastPos > textLength))
+            lastPos = textLength;
         // if we already checked some text of the visible lines, start from there
         if (m_lastCheckedPos)
             textRange.chrg.cpMax = static_cast<Sci_Position>(m_lastCheckedPos);
@@ -227,7 +237,8 @@ void CCmdSpellCheck::Check()
                 auto wordEnd = static_cast<Sci_Position>(Scintilla().WordEndPosition(textRange.chrg.cpMax, TRUE));
                 if (wordEnd <= textRange.chrg.cpMax)
                 {
-                    DebugBreak();
+                    // Should not happen. Abort this check pass instead of
+                    // breaking into a debugger / crashing the application.
                     break;
                 }
                 textRange.chrg.cpMax = wordEnd;
